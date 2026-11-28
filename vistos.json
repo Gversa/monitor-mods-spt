@@ -269,9 +269,33 @@
   "https://sp-mod.com/mod/3473/ai-aim-dodge": "AI Aim Dodge",
   "https://sp-mod.com/mod/3481/awesome-case-resizer": "Awesome Case Resizer",
   "https://sp-mod.com/mod/3480/textures-how-i-want": "Textures How I Want",
-  "https://sp-mod.com/mod/3479/tactical-turn": "Tactical Turn"
+  "https://sp-mod.com/mod/3479/tactical-turn": "Tactical Turn",
+  "https://sp-mod.com/mod/3486/hawkss-alexandre-arms-50-beowulf": "Hawks's Alexandre Arms .50 Beowulf",
+  "https://sp-mod.com/mod/3485/force-restock-trader": "Force restock trader",
+  "https://sp-mod.com/mod/3483/sniper-pack-1": "Sniper Pack 1",
+  "https://sp-mod.com/mod/3482/move-my-pockets": "Move My Pockets"
  },
  "novos": [
+  {
+   "titulo": "Move My Pockets",
+   "link": "https://sp-mod.com/mod/3482/move-my-pockets",
+   "data": "28/11/2026 19:27 UTC"
+  },
+  {
+   "titulo": "Sniper Pack 1",
+   "link": "https://sp-mod.com/mod/3483/sniper-pack-1",
+   "data": "28/11/2026 19:27 UTC"
+  },
+  {
+   "titulo": "Force restock trader",
+   "link": "https://sp-mod.com/mod/3485/force-restock-trader",
+   "data": "28/11/2026 19:27 UTC"
+  },
+  {
+   "titulo": "Hawks's Alexandre Arms .50 Beowulf",
+   "link": "https://sp-mod.com/mod/3486/hawkss-alexandre-arms-50-beowulf",
+   "data": "28/11/2026 19:27 UTC"
+  },
   {
    "titulo": "Tactical Turn",
    "link": "https://sp-mod.com/mod/3479/tactical-turn",
@@ -501,27 +525,7 @@
    "titulo": "Fums' 1.3 Customs Backport",
    "link": "https://sp-mod.com/mod/3434/fums-13-customs-backport",
    "data": "21/11/2026 18:31 UTC"
-  },
-  {
-   "titulo": "StanceWheelPlus",
-   "link": "https://sp-mod.com/mod/3431/stancewheelplus",
-   "data": "21/11/2026 14:40 UTC"
-  },
-  {
-   "titulo": "Scope Handjob",
-   "link": "https://sp-mod.com/mod/3427/scope-handjob",
-   "data": "21/11/2026 12:40 UTC"
-  },
-  {
-   "titulo": "SENTINEL LINK",
-   "link": "https://sp-mod.com/mod/3429/sentinel-link",
-   "data": "21/11/2026 12:40 UTC"
-  },
-  {
-   "titulo": "Mod Pulse",
-   "link": "https://sp-mod.com/mod/3424/mod-pulse",
-   "data": "20/11/2026 12:52 UTC"
   }
  ],
- "ultima_checagem": "28/11/2026 04:28 UTC"
+ "ultima_checagem": "28/11/2026 19:27 UTC"
 }
