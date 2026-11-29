@@ -277,9 +277,45 @@
   "https://sp-mod.com/mod/3489/professional": "Professional",
   "https://sp-mod.com/mod/3488/quick-melee": "Quick Melee",
   "https://sp-mod.com/mod/3487/vinis-m1873-trapdoor": "Vini's M1873 'Trapdoor'",
-  "https://sp-mod.com/mod/3484/special-equipment-container": "Special Equipment Container"
+  "https://sp-mod.com/mod/3484/special-equipment-container": "Special Equipment Container",
+  "https://sp-mod.com/mod/3495/live-trader-assorts": "Live Trader Assorts",
+  "https://sp-mod.com/mod/3494/container-affinities-caf": "Container Affinities (CAF)",
+  "https://sp-mod.com/mod/3493/steyr-tmp-spp": "Steyr TMP & SPP",
+  "https://sp-mod.com/mod/3492/caseflow-quick-stack-to-cases": "CaseFlow — Quick Stack to Cases",
+  "https://sp-mod.com/mod/3491/taukens-recoil-tweaker": "Tauken's Recoil Tweaker",
+  "https://sp-mod.com/mod/3490/cyclic-rate-soundmatch": "Cyclic Rate Soundmatch"
  },
  "novos": [
+  {
+   "titulo": "Cyclic Rate Soundmatch",
+   "link": "https://sp-mod.com/mod/3490/cyclic-rate-soundmatch",
+   "data": "29/11/2026 19:51 UTC"
+  },
+  {
+   "titulo": "Tauken's Recoil Tweaker",
+   "link": "https://sp-mod.com/mod/3491/taukens-recoil-tweaker",
+   "data": "29/11/2026 19:51 UTC"
+  },
+  {
+   "titulo": "CaseFlow — Quick Stack to Cases",
+   "link": "https://sp-mod.com/mod/3492/caseflow-quick-stack-to-cases",
+   "data": "29/11/2026 19:51 UTC"
+  },
+  {
+   "titulo": "Steyr TMP & SPP",
+   "link": "https://sp-mod.com/mod/3493/steyr-tmp-spp",
+   "data": "29/11/2026 19:51 UTC"
+  },
+  {
+   "titulo": "Container Affinities (CAF)",
+   "link": "https://sp-mod.com/mod/3494/container-affinities-caf",
+   "data": "29/11/2026 19:51 UTC"
+  },
+  {
+   "titulo": "Live Trader Assorts",
+   "link": "https://sp-mod.com/mod/3495/live-trader-assorts",
+   "data": "29/11/2026 19:51 UTC"
+  },
   {
    "titulo": "Special Equipment Container",
    "link": "https://sp-mod.com/mod/3484/special-equipment-container",
@@ -499,37 +535,7 @@
    "titulo": "Kel-Tec KSG-12 - SPT 4.1 Port",
    "link": "https://sp-mod.com/mod/3444/kel-tec-ksg-12-spt-41-port",
    "data": "22/11/2026 18:33 UTC"
-  },
-  {
-   "titulo": "Stash Liquidation",
-   "link": "https://sp-mod.com/mod/3441/stash-liquidation",
-   "data": "22/11/2026 16:36 UTC"
-  },
-  {
-   "titulo": "Exoskeleton From TushonkaGroup",
-   "link": "https://sp-mod.com/mod/3437/exoskeleton-from-tushonkagroup",
-   "data": "22/11/2026 12:40 UTC"
-  },
-  {
-   "titulo": "Aftermath (BETA)",
-   "link": "https://sp-mod.com/mod/3440/aftermath-beta",
-   "data": "22/11/2026 12:40 UTC"
-  },
-  {
-   "titulo": "Exhausted Sprint",
-   "link": "https://sp-mod.com/mod/3435/exhausted-sprint",
-   "data": "21/11/2026 23:28 UTC"
-  },
-  {
-   "titulo": "Custom Soundtrack",
-   "link": "https://sp-mod.com/mod/3436/custom-soundtrack",
-   "data": "21/11/2026 23:28 UTC"
-  },
-  {
-   "titulo": "Gaussian Shotgun Pattern",
-   "link": "https://sp-mod.com/mod/3438/gaussian-shotgun-pattern",
-   "data": "21/11/2026 23:28 UTC"
   }
  ],
- "ultima_checagem": "29/11/2026 03:27 UTC"
+ "ultima_checagem": "29/11/2026 19:51 UTC"
 }
