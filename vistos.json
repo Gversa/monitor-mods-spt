@@ -283,9 +283,27 @@
   "https://sp-mod.com/mod/3493/steyr-tmp-spp": "Steyr TMP & SPP",
   "https://sp-mod.com/mod/3492/caseflow-quick-stack-to-cases": "CaseFlow — Quick Stack to Cases",
   "https://sp-mod.com/mod/3491/taukens-recoil-tweaker": "Tauken's Recoil Tweaker",
-  "https://sp-mod.com/mod/3490/cyclic-rate-soundmatch": "Cyclic Rate Soundmatch"
+  "https://sp-mod.com/mod/3490/cyclic-rate-soundmatch": "Cyclic Rate Soundmatch",
+  "https://sp-mod.com/mod/3498/dsr-precision-dsr-1-338-lapua-magnum": "DSR-Precision DSR-1 (.338 Lapua Magnum)",
+  "https://sp-mod.com/mod/3497/maxwell-cat": "Maxwell Cat",
+  "https://sp-mod.com/mod/3496/shmees-survival-mod": "Shmees Survival Mod"
  },
  "novos": [
+  {
+   "titulo": "Shmees Survival Mod",
+   "link": "https://sp-mod.com/mod/3496/shmees-survival-mod",
+   "data": "30/11/2026 03:53 UTC"
+  },
+  {
+   "titulo": "Maxwell Cat",
+   "link": "https://sp-mod.com/mod/3497/maxwell-cat",
+   "data": "30/11/2026 03:53 UTC"
+  },
+  {
+   "titulo": "DSR-Precision DSR-1 (.338 Lapua Magnum)",
+   "link": "https://sp-mod.com/mod/3498/dsr-precision-dsr-1-338-lapua-magnum",
+   "data": "30/11/2026 03:53 UTC"
+  },
   {
    "titulo": "Cyclic Rate Soundmatch",
    "link": "https://sp-mod.com/mod/3490/cyclic-rate-soundmatch",
@@ -520,22 +538,7 @@
    "titulo": "Component Wear",
    "link": "https://sp-mod.com/mod/3445/component-wear",
    "data": "22/11/2026 23:32 UTC"
-  },
-  {
-   "titulo": "One Click Raid Loot Sorting",
-   "link": "https://sp-mod.com/mod/3446/one-click-raid-loot-sorting",
-   "data": "22/11/2026 23:32 UTC"
-  },
-  {
-   "titulo": "Mercy",
-   "link": "https://sp-mod.com/mod/3447/mercy",
-   "data": "22/11/2026 23:32 UTC"
-  },
-  {
-   "titulo": "Kel-Tec KSG-12 - SPT 4.1 Port",
-   "link": "https://sp-mod.com/mod/3444/kel-tec-ksg-12-spt-41-port",
-   "data": "22/11/2026 18:33 UTC"
   }
  ],
- "ultima_checagem": "29/11/2026 19:51 UTC"
+ "ultima_checagem": "30/11/2026 03:53 UTC"
 }
