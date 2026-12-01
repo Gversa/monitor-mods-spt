@@ -286,9 +286,51 @@
   "https://sp-mod.com/mod/3490/cyclic-rate-soundmatch": "Cyclic Rate Soundmatch",
   "https://sp-mod.com/mod/3498/dsr-precision-dsr-1-338-lapua-magnum": "DSR-Precision DSR-1 (.338 Lapua Magnum)",
   "https://sp-mod.com/mod/3497/maxwell-cat": "Maxwell Cat",
-  "https://sp-mod.com/mod/3496/shmees-survival-mod": "Shmees Survival Mod"
+  "https://sp-mod.com/mod/3496/shmees-survival-mod": "Shmees Survival Mod",
+  "https://sp-mod.com/mod/3507/catalogue": "Catalogue",
+  "https://sp-mod.com/mod/3506/damageable-weapons": "Damageable Weapons",
+  "https://sp-mod.com/mod/3504/hawkss-akm-case-hardened": "Hawks's AKM Case Hardened",
+  "https://sp-mod.com/mod/3503/escape-from-tushonka-live-style-launcher": "Escape From Tushonka — Live-style Launcher",
+  "https://sp-mod.com/mod/3501/flesheater-devour-corpses-to-survive-spt-41x": "FleshEater - Devour Corpses to Survive [SPT 4.1.x]",
+  "https://sp-mod.com/mod/3500/kma-wheel": "KMA-Wheel",
+  "https://sp-mod.com/mod/3499/sankese-arms": "Sankese Arms"
  },
  "novos": [
+  {
+   "titulo": "Sankese Arms",
+   "link": "https://sp-mod.com/mod/3499/sankese-arms",
+   "data": "01/12/2026 00:52 UTC"
+  },
+  {
+   "titulo": "KMA-Wheel",
+   "link": "https://sp-mod.com/mod/3500/kma-wheel",
+   "data": "01/12/2026 00:52 UTC"
+  },
+  {
+   "titulo": "FleshEater - Devour Corpses to Survive [SPT 4.1.x]",
+   "link": "https://sp-mod.com/mod/3501/flesheater-devour-corpses-to-survive-spt-41x",
+   "data": "01/12/2026 00:52 UTC"
+  },
+  {
+   "titulo": "Escape From Tushonka — Live-style Launcher",
+   "link": "https://sp-mod.com/mod/3503/escape-from-tushonka-live-style-launcher",
+   "data": "01/12/2026 00:52 UTC"
+  },
+  {
+   "titulo": "Hawks's AKM Case Hardened",
+   "link": "https://sp-mod.com/mod/3504/hawkss-akm-case-hardened",
+   "data": "01/12/2026 00:52 UTC"
+  },
+  {
+   "titulo": "Damageable Weapons",
+   "link": "https://sp-mod.com/mod/3506/damageable-weapons",
+   "data": "01/12/2026 00:52 UTC"
+  },
+  {
+   "titulo": "Catalogue",
+   "link": "https://sp-mod.com/mod/3507/catalogue",
+   "data": "01/12/2026 00:52 UTC"
+  },
   {
    "titulo": "Shmees Survival Mod",
    "link": "https://sp-mod.com/mod/3496/shmees-survival-mod",
@@ -503,42 +545,7 @@
    "titulo": "Hide Armor",
    "link": "https://sp-mod.com/mod/3448/hide-armor",
    "data": "23/11/2026 23:16 UTC"
-  },
-  {
-   "titulo": "Hoxton the British Gentleman",
-   "link": "https://sp-mod.com/mod/3449/hoxton-the-british-gentleman",
-   "data": "23/11/2026 23:16 UTC"
-  },
-  {
-   "titulo": "Rediscovered Loot Fix",
-   "link": "https://sp-mod.com/mod/3451/rediscovered-loot-fix",
-   "data": "23/11/2026 23:16 UTC"
-  },
-  {
-   "titulo": "Juggernaut From TushonkaGroup",
-   "link": "https://sp-mod.com/mod/3452/juggernaut-from-tushonkagroup",
-   "data": "23/11/2026 23:16 UTC"
-  },
-  {
-   "titulo": "Nicotine",
-   "link": "https://sp-mod.com/mod/3453/nicotine",
-   "data": "23/11/2026 23:16 UTC"
-  },
-  {
-   "titulo": "Hawks's M135 Arges Minigun",
-   "link": "https://sp-mod.com/mod/3454/hawkss-m135-arges-minigun",
-   "data": "23/11/2026 23:16 UTC"
-  },
-  {
-   "titulo": "COMET",
-   "link": "https://sp-mod.com/mod/3443/comet",
-   "data": "22/11/2026 23:32 UTC"
-  },
-  {
-   "titulo": "Component Wear",
-   "link": "https://sp-mod.com/mod/3445/component-wear",
-   "data": "22/11/2026 23:32 UTC"
   }
  ],
- "ultima_checagem": "30/11/2026 03:53 UTC"
+ "ultima_checagem": "01/12/2026 00:52 UTC"
 }
