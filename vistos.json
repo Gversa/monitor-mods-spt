@@ -293,9 +293,39 @@
   "https://sp-mod.com/mod/3503/escape-from-tushonka-live-style-launcher": "Escape From Tushonka — Live-style Launcher",
   "https://sp-mod.com/mod/3501/flesheater-devour-corpses-to-survive-spt-41x": "FleshEater - Devour Corpses to Survive [SPT 4.1.x]",
   "https://sp-mod.com/mod/3500/kma-wheel": "KMA-Wheel",
-  "https://sp-mod.com/mod/3499/sankese-arms": "Sankese Arms"
+  "https://sp-mod.com/mod/3499/sankese-arms": "Sankese Arms",
+  "https://sp-mod.com/mod/3513/no-more-inertia": "NO MORE INERTIA",
+  "https://sp-mod.com/mod/3512/grove-coop-fixes": "Grove Coop Fixes",
+  "https://sp-mod.com/mod/3511/tactical-selector": "Tactical Selector",
+  "https://sp-mod.com/mod/3510/shwngs-auto-stances": "Shwng's Auto Stances",
+  "https://sp-mod.com/mod/3509/tushonka-jumpscare": "Tushonka-Jumpscare"
  },
  "novos": [
+  {
+   "titulo": "Tushonka-Jumpscare",
+   "link": "https://sp-mod.com/mod/3509/tushonka-jumpscare",
+   "data": "02/12/2026 10:00 UTC"
+  },
+  {
+   "titulo": "Shwng's Auto Stances",
+   "link": "https://sp-mod.com/mod/3510/shwngs-auto-stances",
+   "data": "02/12/2026 10:00 UTC"
+  },
+  {
+   "titulo": "Tactical Selector",
+   "link": "https://sp-mod.com/mod/3511/tactical-selector",
+   "data": "02/12/2026 10:00 UTC"
+  },
+  {
+   "titulo": "Grove Coop Fixes",
+   "link": "https://sp-mod.com/mod/3512/grove-coop-fixes",
+   "data": "02/12/2026 10:00 UTC"
+  },
+  {
+   "titulo": "NO MORE INERTIA",
+   "link": "https://sp-mod.com/mod/3513/no-more-inertia",
+   "data": "02/12/2026 10:00 UTC"
+  },
   {
    "titulo": "Sankese Arms",
    "link": "https://sp-mod.com/mod/3499/sankese-arms",
@@ -520,32 +550,7 @@
    "titulo": "Escape With Pulchra",
    "link": "https://sp-mod.com/mod/3457/escape-with-pulchra",
    "data": "24/11/2026 21:51 UTC"
-  },
-  {
-   "titulo": "Fast Bot Loadouts",
-   "link": "https://sp-mod.com/mod/3458/fast-bot-loadouts",
-   "data": "24/11/2026 21:51 UTC"
-  },
-  {
-   "titulo": "Hawks's Ballistic Shields",
-   "link": "https://sp-mod.com/mod/3459/hawkss-ballistic-shields",
-   "data": "24/11/2026 21:51 UTC"
-  },
-  {
-   "titulo": "[V_OS] ECU - Expanded Crafting UI",
-   "link": "https://sp-mod.com/mod/3460/v-os-ecu-expanded-crafting-ui",
-   "data": "24/11/2026 21:51 UTC"
-  },
-  {
-   "titulo": "One Click Sell Nested Loot",
-   "link": "https://sp-mod.com/mod/3441/one-click-sell-nested-loot",
-   "data": "23/11/2026 23:16 UTC"
-  },
-  {
-   "titulo": "Hide Armor",
-   "link": "https://sp-mod.com/mod/3448/hide-armor",
-   "data": "23/11/2026 23:16 UTC"
   }
  ],
- "ultima_checagem": "01/12/2026 00:52 UTC"
+ "ultima_checagem": "02/12/2026 10:00 UTC"
 }
