@@ -298,9 +298,39 @@
   "https://sp-mod.com/mod/3512/grove-coop-fixes": "Grove Coop Fixes",
   "https://sp-mod.com/mod/3511/tactical-selector": "Tactical Selector",
   "https://sp-mod.com/mod/3510/shwngs-auto-stances": "Shwng's Auto Stances",
-  "https://sp-mod.com/mod/3509/tushonka-jumpscare": "Tushonka-Jumpscare"
+  "https://sp-mod.com/mod/3509/tushonka-jumpscare": "Tushonka-Jumpscare",
+  "https://sp-mod.com/mod/3517/bullets-hurt": "Bullets Hurt",
+  "https://sp-mod.com/mod/3516/magazine-ammo-info": "Magazine Ammo Info",
+  "https://sp-mod.com/mod/3515/tushonka-combat-music": "Tushonka Combat Music",
+  "https://sp-mod.com/mod/3514/mit": "M&IT",
+  "https://sp-mod.com/mod/3505/satellite-overlay": "Satellite Overlay"
  },
  "novos": [
+  {
+   "titulo": "Satellite Overlay",
+   "link": "https://sp-mod.com/mod/3505/satellite-overlay",
+   "data": "03/12/2026 14:21 UTC"
+  },
+  {
+   "titulo": "M&IT",
+   "link": "https://sp-mod.com/mod/3514/mit",
+   "data": "03/12/2026 14:21 UTC"
+  },
+  {
+   "titulo": "Tushonka Combat Music",
+   "link": "https://sp-mod.com/mod/3515/tushonka-combat-music",
+   "data": "03/12/2026 14:21 UTC"
+  },
+  {
+   "titulo": "Magazine Ammo Info",
+   "link": "https://sp-mod.com/mod/3516/magazine-ammo-info",
+   "data": "03/12/2026 14:21 UTC"
+  },
+  {
+   "titulo": "Bullets Hurt",
+   "link": "https://sp-mod.com/mod/3517/bullets-hurt",
+   "data": "03/12/2026 14:21 UTC"
+  },
   {
    "titulo": "Tushonka-Jumpscare",
    "link": "https://sp-mod.com/mod/3509/tushonka-jumpscare",
@@ -525,32 +555,7 @@
    "titulo": "Welcome Gifts",
    "link": "https://sp-mod.com/mod/3461/welcome-gifts",
    "data": "25/11/2026 20:58 UTC"
-  },
-  {
-   "titulo": "BetterFlashbang",
-   "link": "https://sp-mod.com/mod/3463/betterflashbang",
-   "data": "25/11/2026 20:58 UTC"
-  },
-  {
-   "titulo": "Better tactical devices handling",
-   "link": "https://sp-mod.com/mod/3464/better-tactical-devices-handling",
-   "data": "25/11/2026 20:58 UTC"
-  },
-  {
-   "titulo": "Cultist Circle Valuator",
-   "link": "https://sp-mod.com/mod/3465/cultist-circle-valuator",
-   "data": "25/11/2026 20:58 UTC"
-  },
-  {
-   "titulo": "Tushonka: Most Wanted",
-   "link": "https://sp-mod.com/mod/3455/tushonka-most-wanted",
-   "data": "24/11/2026 21:51 UTC"
-  },
-  {
-   "titulo": "Escape With Pulchra",
-   "link": "https://sp-mod.com/mod/3457/escape-with-pulchra",
-   "data": "24/11/2026 21:51 UTC"
   }
  ],
- "ultima_checagem": "02/12/2026 10:00 UTC"
+ "ultima_checagem": "03/12/2026 14:21 UTC"
 }
