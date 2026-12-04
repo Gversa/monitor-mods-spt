@@ -303,9 +303,45 @@
   "https://sp-mod.com/mod/3516/magazine-ammo-info": "Magazine Ammo Info",
   "https://sp-mod.com/mod/3515/tushonka-combat-music": "Tushonka Combat Music",
   "https://sp-mod.com/mod/3514/mit": "M&IT",
-  "https://sp-mod.com/mod/3505/satellite-overlay": "Satellite Overlay"
+  "https://sp-mod.com/mod/3505/satellite-overlay": "Satellite Overlay",
+  "https://sp-mod.com/mod/3525/spt-speedups": "SPT Speedups",
+  "https://sp-mod.com/mod/3524/hide-equipment-silhouette": "Hide Equipment Silhouette",
+  "https://sp-mod.com/mod/3523/in-raid-map-field-tablet": "In-Raid Map (Field Tablet)",
+  "https://sp-mod.com/mod/3522/traktor-perks": "Traktor Perks",
+  "https://sp-mod.com/mod/3521/clean-health-condition": "Clean Health Condition",
+  "https://sp-mod.com/mod/3520/sharper-item-icons": "Sharper Item Icons"
  },
  "novos": [
+  {
+   "titulo": "Sharper Item Icons",
+   "link": "https://sp-mod.com/mod/3520/sharper-item-icons",
+   "data": "04/12/2026 08:50 UTC"
+  },
+  {
+   "titulo": "Clean Health Condition",
+   "link": "https://sp-mod.com/mod/3521/clean-health-condition",
+   "data": "04/12/2026 08:50 UTC"
+  },
+  {
+   "titulo": "Traktor Perks",
+   "link": "https://sp-mod.com/mod/3522/traktor-perks",
+   "data": "04/12/2026 08:50 UTC"
+  },
+  {
+   "titulo": "In-Raid Map (Field Tablet)",
+   "link": "https://sp-mod.com/mod/3523/in-raid-map-field-tablet",
+   "data": "04/12/2026 08:50 UTC"
+  },
+  {
+   "titulo": "Hide Equipment Silhouette",
+   "link": "https://sp-mod.com/mod/3524/hide-equipment-silhouette",
+   "data": "04/12/2026 08:50 UTC"
+  },
+  {
+   "titulo": "SPT Speedups",
+   "link": "https://sp-mod.com/mod/3525/spt-speedups",
+   "data": "04/12/2026 08:50 UTC"
+  },
   {
    "titulo": "Satellite Overlay",
    "link": "https://sp-mod.com/mod/3505/satellite-overlay",
@@ -525,37 +561,7 @@
    "titulo": "Tushonka-Christmas -> Add 16 Translations",
    "link": "https://sp-mod.com/mod/3471/tushonka-christmas-add-16-translations",
    "data": "27/11/2026 04:43 UTC"
-  },
-  {
-   "titulo": "Manimals Mag Drop Sound Backport",
-   "link": "https://sp-mod.com/mod/3472/manimals-mag-drop-sound-backport",
-   "data": "27/11/2026 04:43 UTC"
-  },
-  {
-   "titulo": "Project Refresh",
-   "link": "https://sp-mod.com/mod/3456/project-refresh",
-   "data": "26/11/2026 20:50 UTC"
-  },
-  {
-   "titulo": "L115",
-   "link": "https://sp-mod.com/mod/3469/l115",
-   "data": "26/11/2026 20:50 UTC"
-  },
-  {
-   "titulo": "Skeleton Key",
-   "link": "https://sp-mod.com/mod/3466/skeleton-key",
-   "data": "26/11/2026 04:39 UTC"
-  },
-  {
-   "titulo": "Manimal's Mask Maintenance",
-   "link": "https://sp-mod.com/mod/3467/manimals-mask-maintenance",
-   "data": "26/11/2026 04:39 UTC"
-  },
-  {
-   "titulo": "Welcome Gifts",
-   "link": "https://sp-mod.com/mod/3461/welcome-gifts",
-   "data": "25/11/2026 20:58 UTC"
   }
  ],
- "ultima_checagem": "03/12/2026 14:21 UTC"
+ "ultima_checagem": "04/12/2026 08:50 UTC"
 }
