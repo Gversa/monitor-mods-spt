@@ -309,9 +309,39 @@
   "https://sp-mod.com/mod/3523/in-raid-map-field-tablet": "In-Raid Map (Field Tablet)",
   "https://sp-mod.com/mod/3522/traktor-perks": "Traktor Perks",
   "https://sp-mod.com/mod/3521/clean-health-condition": "Clean Health Condition",
-  "https://sp-mod.com/mod/3520/sharper-item-icons": "Sharper Item Icons"
+  "https://sp-mod.com/mod/3520/sharper-item-icons": "Sharper Item Icons",
+  "https://sp-mod.com/mod/3530/tushonka-buyback-system": "Tushonka BuyBack System",
+  "https://sp-mod.com/mod/3529/batteries-recharged": "Batteries Recharged",
+  "https://sp-mod.com/mod/3528/gol": "GOL",
+  "https://sp-mod.com/mod/3527/in-raid-repair": "In-Raid Repair",
+  "https://sp-mod.com/mod/3526/quest-checkmarks-redux": "Quest Checkmarks Redux"
  },
  "novos": [
+  {
+   "titulo": "Quest Checkmarks Redux",
+   "link": "https://sp-mod.com/mod/3526/quest-checkmarks-redux",
+   "data": "04/12/2026 20:13 UTC"
+  },
+  {
+   "titulo": "In-Raid Repair",
+   "link": "https://sp-mod.com/mod/3527/in-raid-repair",
+   "data": "04/12/2026 20:13 UTC"
+  },
+  {
+   "titulo": "GOL",
+   "link": "https://sp-mod.com/mod/3528/gol",
+   "data": "04/12/2026 20:13 UTC"
+  },
+  {
+   "titulo": "Batteries Recharged",
+   "link": "https://sp-mod.com/mod/3529/batteries-recharged",
+   "data": "04/12/2026 20:13 UTC"
+  },
+  {
+   "titulo": "Tushonka BuyBack System",
+   "link": "https://sp-mod.com/mod/3530/tushonka-buyback-system",
+   "data": "04/12/2026 20:13 UTC"
+  },
   {
    "titulo": "Sharper Item Icons",
    "link": "https://sp-mod.com/mod/3520/sharper-item-icons",
@@ -536,32 +566,7 @@
    "titulo": "Stash Insure All (SIA)",
    "link": "https://sp-mod.com/mod/3474/stash-insure-all-sia",
    "data": "27/11/2026 20:35 UTC"
-  },
-  {
-   "titulo": "Make It Found In Raid",
-   "link": "https://sp-mod.com/mod/3476/make-it-found-in-raid",
-   "data": "27/11/2026 20:35 UTC"
-  },
-  {
-   "titulo": "Mort’s Arsenal",
-   "link": "https://sp-mod.com/mod/3477/morts-arsenal",
-   "data": "27/11/2026 20:35 UTC"
-  },
-  {
-   "titulo": "Legacy Armor",
-   "link": "https://sp-mod.com/mod/3478/legacy-armor",
-   "data": "27/11/2026 20:35 UTC"
-  },
-  {
-   "titulo": "Hawks's \"The Judge\" .410 Revolver",
-   "link": "https://sp-mod.com/mod/3470/hawkss-the-judge-410-revolver",
-   "data": "27/11/2026 04:43 UTC"
-  },
-  {
-   "titulo": "Tushonka-Christmas -> Add 16 Translations",
-   "link": "https://sp-mod.com/mod/3471/tushonka-christmas-add-16-translations",
-   "data": "27/11/2026 04:43 UTC"
   }
  ],
- "ultima_checagem": "04/12/2026 08:50 UTC"
+ "ultima_checagem": "04/12/2026 20:13 UTC"
 }
