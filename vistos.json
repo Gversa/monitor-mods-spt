@@ -315,9 +315,69 @@
   "https://sp-mod.com/mod/3528/gol": "GOL",
   "https://sp-mod.com/mod/3527/in-raid-repair": "In-Raid Repair",
   "https://sp-mod.com/mod/3526/quest-checkmarks-redux": "Quest Checkmarks Redux",
-  "https://sp-mod.com/mod/3531/hawkss-micro-draco-pistol": "Hawks's Micro Draco Pistol"
+  "https://sp-mod.com/mod/3531/hawkss-micro-draco-pistol": "Hawks's Micro Draco Pistol",
+  "https://sp-mod.com/mod/3543/live-gear-preview": "Live Gear Preview",
+  "https://sp-mod.com/mod/3540/pinned-secure-container": "Pinned Secure Container",
+  "https://sp-mod.com/mod/3539/full-cost-insurance": "Full Cost Insurance",
+  "https://sp-mod.com/mod/3538/training-day-16-translations": "Training Day -> 16 Translations",
+  "https://sp-mod.com/mod/3537/ahav4ik-valvss": "ahav4ik-ValVss",
+  "https://sp-mod.com/mod/3536/no-sensitivity-debuff": "No Sensitivity Debuff",
+  "https://sp-mod.com/mod/3535/door-interrupt": "Door Interrupt",
+  "https://sp-mod.com/mod/3534/snowing-be-gone": "Snowing Be Gone",
+  "https://sp-mod.com/mod/3533/satellite-infil": "Satellite Infil",
+  "https://sp-mod.com/mod/3532/the-9x39-double-pack-ots-12-ak-9": "The 9x39 Double Pack - OTs-12 & AK-9"
  },
  "novos": [
+  {
+   "titulo": "The 9x39 Double Pack - OTs-12 & AK-9",
+   "link": "https://sp-mod.com/mod/3532/the-9x39-double-pack-ots-12-ak-9",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "Satellite Infil",
+   "link": "https://sp-mod.com/mod/3533/satellite-infil",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "Snowing Be Gone",
+   "link": "https://sp-mod.com/mod/3534/snowing-be-gone",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "Door Interrupt",
+   "link": "https://sp-mod.com/mod/3535/door-interrupt",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "No Sensitivity Debuff",
+   "link": "https://sp-mod.com/mod/3536/no-sensitivity-debuff",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "ahav4ik-ValVss",
+   "link": "https://sp-mod.com/mod/3537/ahav4ik-valvss",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "Training Day -> 16 Translations",
+   "link": "https://sp-mod.com/mod/3538/training-day-16-translations",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "Full Cost Insurance",
+   "link": "https://sp-mod.com/mod/3539/full-cost-insurance",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "Pinned Secure Container",
+   "link": "https://sp-mod.com/mod/3540/pinned-secure-container",
+   "data": "05/12/2026 19:47 UTC"
+  },
+  {
+   "titulo": "Live Gear Preview",
+   "link": "https://sp-mod.com/mod/3543/live-gear-preview",
+   "data": "05/12/2026 19:47 UTC"
+  },
   {
    "titulo": "Hawks's Micro Draco Pistol",
    "link": "https://sp-mod.com/mod/3531/hawkss-micro-draco-pistol",
@@ -517,57 +577,7 @@
    "titulo": "Vini's M1873 'Trapdoor'",
    "link": "https://sp-mod.com/mod/3487/vinis-m1873-trapdoor",
    "data": "29/11/2026 03:27 UTC"
-  },
-  {
-   "titulo": "Quick Melee",
-   "link": "https://sp-mod.com/mod/3488/quick-melee",
-   "data": "29/11/2026 03:27 UTC"
-  },
-  {
-   "titulo": "Professional",
-   "link": "https://sp-mod.com/mod/3489/professional",
-   "data": "29/11/2026 03:27 UTC"
-  },
-  {
-   "titulo": "Move My Pockets",
-   "link": "https://sp-mod.com/mod/3482/move-my-pockets",
-   "data": "28/11/2026 19:27 UTC"
-  },
-  {
-   "titulo": "Sniper Pack 1",
-   "link": "https://sp-mod.com/mod/3483/sniper-pack-1",
-   "data": "28/11/2026 19:27 UTC"
-  },
-  {
-   "titulo": "Force restock trader",
-   "link": "https://sp-mod.com/mod/3485/force-restock-trader",
-   "data": "28/11/2026 19:27 UTC"
-  },
-  {
-   "titulo": "Hawks's Alexandre Arms .50 Beowulf",
-   "link": "https://sp-mod.com/mod/3486/hawkss-alexandre-arms-50-beowulf",
-   "data": "28/11/2026 19:27 UTC"
-  },
-  {
-   "titulo": "Tactical Turn",
-   "link": "https://sp-mod.com/mod/3479/tactical-turn",
-   "data": "28/11/2026 04:28 UTC"
-  },
-  {
-   "titulo": "Textures How I Want",
-   "link": "https://sp-mod.com/mod/3480/textures-how-i-want",
-   "data": "28/11/2026 04:28 UTC"
-  },
-  {
-   "titulo": "Awesome Case Resizer",
-   "link": "https://sp-mod.com/mod/3481/awesome-case-resizer",
-   "data": "28/11/2026 04:28 UTC"
-  },
-  {
-   "titulo": "AI Aim Dodge",
-   "link": "https://sp-mod.com/mod/3473/ai-aim-dodge",
-   "data": "27/11/2026 20:35 UTC"
   }
  ],
- "ultima_checagem": "05/12/2026 04:01 UTC"
+ "ultima_checagem": "05/12/2026 19:47 UTC"
 }
