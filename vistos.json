@@ -314,9 +314,15 @@
   "https://sp-mod.com/mod/3529/batteries-recharged": "Batteries Recharged",
   "https://sp-mod.com/mod/3528/gol": "GOL",
   "https://sp-mod.com/mod/3527/in-raid-repair": "In-Raid Repair",
-  "https://sp-mod.com/mod/3526/quest-checkmarks-redux": "Quest Checkmarks Redux"
+  "https://sp-mod.com/mod/3526/quest-checkmarks-redux": "Quest Checkmarks Redux",
+  "https://sp-mod.com/mod/3531/hawkss-micro-draco-pistol": "Hawks's Micro Draco Pistol"
  },
  "novos": [
+  {
+   "titulo": "Hawks's Micro Draco Pistol",
+   "link": "https://sp-mod.com/mod/3531/hawkss-micro-draco-pistol",
+   "data": "05/12/2026 04:01 UTC"
+  },
   {
    "titulo": "Quest Checkmarks Redux",
    "link": "https://sp-mod.com/mod/3526/quest-checkmarks-redux",
@@ -561,12 +567,7 @@
    "titulo": "AI Aim Dodge",
    "link": "https://sp-mod.com/mod/3473/ai-aim-dodge",
    "data": "27/11/2026 20:35 UTC"
-  },
-  {
-   "titulo": "Stash Insure All (SIA)",
-   "link": "https://sp-mod.com/mod/3474/stash-insure-all-sia",
-   "data": "27/11/2026 20:35 UTC"
   }
  ],
- "ultima_checagem": "04/12/2026 20:13 UTC"
+ "ultima_checagem": "05/12/2026 04:01 UTC"
 }
