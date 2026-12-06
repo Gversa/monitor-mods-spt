@@ -328,9 +328,45 @@
   "https://sp-mod.com/mod/3532/the-9x39-double-pack-ots-12-ak-9": "The 9x39 Double Pack - OTs-12 & AK-9",
   "https://sp-mod.com/mod/3547/yet-another-optimization-nobody-asked-for": "Yet Another Optimization Nobody Asked For",
   "https://sp-mod.com/mod/3546/telemetry": "Telemetry",
-  "https://sp-mod.com/mod/3544/engine-fixes": "Engine Fixes"
+  "https://sp-mod.com/mod/3544/engine-fixes": "Engine Fixes",
+  "https://sp-mod.com/mod/3554/super-build": "Super Build",
+  "https://sp-mod.com/mod/3553/quest-screen-ui": "Quest Screen UI",
+  "https://sp-mod.com/mod/3552/quest-screen-optimization": "Quest Screen Optimization",
+  "https://sp-mod.com/mod/3551/gun-pocket": "Gun Pocket",
+  "https://sp-mod.com/mod/3550/panacea": "Panacea",
+  "https://sp-mod.com/mod/3549/k-3ps-c": "K-3PS-C"
  },
  "novos": [
+  {
+   "titulo": "K-3PS-C",
+   "link": "https://sp-mod.com/mod/3549/k-3ps-c",
+   "data": "06/12/2026 19:46 UTC"
+  },
+  {
+   "titulo": "Panacea",
+   "link": "https://sp-mod.com/mod/3550/panacea",
+   "data": "06/12/2026 19:46 UTC"
+  },
+  {
+   "titulo": "Gun Pocket",
+   "link": "https://sp-mod.com/mod/3551/gun-pocket",
+   "data": "06/12/2026 19:46 UTC"
+  },
+  {
+   "titulo": "Quest Screen Optimization",
+   "link": "https://sp-mod.com/mod/3552/quest-screen-optimization",
+   "data": "06/12/2026 19:46 UTC"
+  },
+  {
+   "titulo": "Quest Screen UI",
+   "link": "https://sp-mod.com/mod/3553/quest-screen-ui",
+   "data": "06/12/2026 19:46 UTC"
+  },
+  {
+   "titulo": "Super Build",
+   "link": "https://sp-mod.com/mod/3554/super-build",
+   "data": "06/12/2026 19:46 UTC"
+  },
   {
    "titulo": "Engine Fixes",
    "link": "https://sp-mod.com/mod/3544/engine-fixes",
@@ -550,37 +586,7 @@
    "titulo": "Maxwell Cat",
    "link": "https://sp-mod.com/mod/3497/maxwell-cat",
    "data": "30/11/2026 03:53 UTC"
-  },
-  {
-   "titulo": "DSR-Precision DSR-1 (.338 Lapua Magnum)",
-   "link": "https://sp-mod.com/mod/3498/dsr-precision-dsr-1-338-lapua-magnum",
-   "data": "30/11/2026 03:53 UTC"
-  },
-  {
-   "titulo": "Cyclic Rate Soundmatch",
-   "link": "https://sp-mod.com/mod/3490/cyclic-rate-soundmatch",
-   "data": "29/11/2026 19:51 UTC"
-  },
-  {
-   "titulo": "Tauken's Recoil Tweaker",
-   "link": "https://sp-mod.com/mod/3491/taukens-recoil-tweaker",
-   "data": "29/11/2026 19:51 UTC"
-  },
-  {
-   "titulo": "CaseFlow — Quick Stack to Cases",
-   "link": "https://sp-mod.com/mod/3492/caseflow-quick-stack-to-cases",
-   "data": "29/11/2026 19:51 UTC"
-  },
-  {
-   "titulo": "Steyr TMP & SPP",
-   "link": "https://sp-mod.com/mod/3493/steyr-tmp-spp",
-   "data": "29/11/2026 19:51 UTC"
-  },
-  {
-   "titulo": "Container Affinities (CAF)",
-   "link": "https://sp-mod.com/mod/3494/container-affinities-caf",
-   "data": "29/11/2026 19:51 UTC"
   }
  ],
- "ultima_checagem": "06/12/2026 03:39 UTC"
+ "ultima_checagem": "06/12/2026 19:46 UTC"
 }
