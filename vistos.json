@@ -325,9 +325,27 @@
   "https://sp-mod.com/mod/3535/door-interrupt": "Door Interrupt",
   "https://sp-mod.com/mod/3534/snowing-be-gone": "Snowing Be Gone",
   "https://sp-mod.com/mod/3533/satellite-infil": "Satellite Infil",
-  "https://sp-mod.com/mod/3532/the-9x39-double-pack-ots-12-ak-9": "The 9x39 Double Pack - OTs-12 & AK-9"
+  "https://sp-mod.com/mod/3532/the-9x39-double-pack-ots-12-ak-9": "The 9x39 Double Pack - OTs-12 & AK-9",
+  "https://sp-mod.com/mod/3547/yet-another-optimization-nobody-asked-for": "Yet Another Optimization Nobody Asked For",
+  "https://sp-mod.com/mod/3546/telemetry": "Telemetry",
+  "https://sp-mod.com/mod/3544/engine-fixes": "Engine Fixes"
  },
  "novos": [
+  {
+   "titulo": "Engine Fixes",
+   "link": "https://sp-mod.com/mod/3544/engine-fixes",
+   "data": "06/12/2026 03:39 UTC"
+  },
+  {
+   "titulo": "Telemetry",
+   "link": "https://sp-mod.com/mod/3546/telemetry",
+   "data": "06/12/2026 03:39 UTC"
+  },
+  {
+   "titulo": "Yet Another Optimization Nobody Asked For",
+   "link": "https://sp-mod.com/mod/3547/yet-another-optimization-nobody-asked-for",
+   "data": "06/12/2026 03:39 UTC"
+  },
   {
    "titulo": "The 9x39 Double Pack - OTs-12 & AK-9",
    "link": "https://sp-mod.com/mod/3532/the-9x39-double-pack-ots-12-ak-9",
@@ -562,22 +580,7 @@
    "titulo": "Container Affinities (CAF)",
    "link": "https://sp-mod.com/mod/3494/container-affinities-caf",
    "data": "29/11/2026 19:51 UTC"
-  },
-  {
-   "titulo": "Live Trader Assorts",
-   "link": "https://sp-mod.com/mod/3495/live-trader-assorts",
-   "data": "29/11/2026 19:51 UTC"
-  },
-  {
-   "titulo": "Special Equipment Container",
-   "link": "https://sp-mod.com/mod/3484/special-equipment-container",
-   "data": "29/11/2026 03:27 UTC"
-  },
-  {
-   "titulo": "Vini's M1873 'Trapdoor'",
-   "link": "https://sp-mod.com/mod/3487/vinis-m1873-trapdoor",
-   "data": "29/11/2026 03:27 UTC"
   }
  ],
- "ultima_checagem": "05/12/2026 19:47 UTC"
+ "ultima_checagem": "06/12/2026 03:39 UTC"
 }
