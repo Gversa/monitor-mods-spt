@@ -334,9 +334,15 @@
   "https://sp-mod.com/mod/3552/quest-screen-optimization": "Quest Screen Optimization",
   "https://sp-mod.com/mod/3551/gun-pocket": "Gun Pocket",
   "https://sp-mod.com/mod/3550/panacea": "Panacea",
-  "https://sp-mod.com/mod/3549/k-3ps-c": "K-3PS-C"
+  "https://sp-mod.com/mod/3549/k-3ps-c": "K-3PS-C",
+  "https://sp-mod.com/mod/3555/scope-glassplay": "Scope Glassplay"
  },
  "novos": [
+  {
+   "titulo": "Scope Glassplay",
+   "link": "https://sp-mod.com/mod/3555/scope-glassplay",
+   "data": "07/12/2026 03:57 UTC"
+  },
   {
    "titulo": "K-3PS-C",
    "link": "https://sp-mod.com/mod/3549/k-3ps-c",
@@ -581,12 +587,7 @@
    "titulo": "Shmees Survival Mod",
    "link": "https://sp-mod.com/mod/3496/shmees-survival-mod",
    "data": "30/11/2026 03:53 UTC"
-  },
-  {
-   "titulo": "Maxwell Cat",
-   "link": "https://sp-mod.com/mod/3497/maxwell-cat",
-   "data": "30/11/2026 03:53 UTC"
   }
  ],
- "ultima_checagem": "06/12/2026 19:46 UTC"
+ "ultima_checagem": "07/12/2026 03:57 UTC"
 }
