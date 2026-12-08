@@ -335,9 +335,39 @@
   "https://sp-mod.com/mod/3551/gun-pocket": "Gun Pocket",
   "https://sp-mod.com/mod/3550/panacea": "Panacea",
   "https://sp-mod.com/mod/3549/k-3ps-c": "K-3PS-C",
-  "https://sp-mod.com/mod/3555/scope-glassplay": "Scope Glassplay"
+  "https://sp-mod.com/mod/3555/scope-glassplay": "Scope Glassplay",
+  "https://sp-mod.com/mod/3561/loadout-check": "Loadout Check",
+  "https://sp-mod.com/mod/3560/leave-containers-open": "Leave Containers Open",
+  "https://sp-mod.com/mod/3558/hawkss-sr3m-metal-gear-solid-d": "Hawks's SR‑3M Metal Gear Solid Δ",
+  "https://sp-mod.com/mod/3557/sentinel-min": "SENTINEL MIN",
+  "https://sp-mod.com/mod/3556/hawkss-colt-c7-lsw": "Hawks's Colt C7 LSW"
  },
  "novos": [
+  {
+   "titulo": "Hawks's Colt C7 LSW",
+   "link": "https://sp-mod.com/mod/3556/hawkss-colt-c7-lsw",
+   "data": "08/12/2026 01:07 UTC"
+  },
+  {
+   "titulo": "SENTINEL MIN",
+   "link": "https://sp-mod.com/mod/3557/sentinel-min",
+   "data": "08/12/2026 01:07 UTC"
+  },
+  {
+   "titulo": "Hawks's SR‑3M Metal Gear Solid Δ",
+   "link": "https://sp-mod.com/mod/3558/hawkss-sr3m-metal-gear-solid-d",
+   "data": "08/12/2026 01:07 UTC"
+  },
+  {
+   "titulo": "Leave Containers Open",
+   "link": "https://sp-mod.com/mod/3560/leave-containers-open",
+   "data": "08/12/2026 01:07 UTC"
+  },
+  {
+   "titulo": "Loadout Check",
+   "link": "https://sp-mod.com/mod/3561/loadout-check",
+   "data": "08/12/2026 01:07 UTC"
+  },
   {
    "titulo": "Scope Glassplay",
    "link": "https://sp-mod.com/mod/3555/scope-glassplay",
@@ -562,32 +592,7 @@
    "titulo": "FleshEater - Devour Corpses to Survive [SPT 4.1.x]",
    "link": "https://sp-mod.com/mod/3501/flesheater-devour-corpses-to-survive-spt-41x",
    "data": "01/12/2026 00:52 UTC"
-  },
-  {
-   "titulo": "Escape From Tushonka — Live-style Launcher",
-   "link": "https://sp-mod.com/mod/3503/escape-from-tushonka-live-style-launcher",
-   "data": "01/12/2026 00:52 UTC"
-  },
-  {
-   "titulo": "Hawks's AKM Case Hardened",
-   "link": "https://sp-mod.com/mod/3504/hawkss-akm-case-hardened",
-   "data": "01/12/2026 00:52 UTC"
-  },
-  {
-   "titulo": "Damageable Weapons",
-   "link": "https://sp-mod.com/mod/3506/damageable-weapons",
-   "data": "01/12/2026 00:52 UTC"
-  },
-  {
-   "titulo": "Catalogue",
-   "link": "https://sp-mod.com/mod/3507/catalogue",
-   "data": "01/12/2026 00:52 UTC"
-  },
-  {
-   "titulo": "Shmees Survival Mod",
-   "link": "https://sp-mod.com/mod/3496/shmees-survival-mod",
-   "data": "30/11/2026 03:53 UTC"
   }
  ],
- "ultima_checagem": "07/12/2026 03:57 UTC"
+ "ultima_checagem": "08/12/2026 01:07 UTC"
 }
