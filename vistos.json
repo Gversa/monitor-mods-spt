@@ -349,9 +349,39 @@
   "https://sp-mod.com/mod/3565/framesweep": "FrameSweep",
   "https://sp-mod.com/mod/3564/smol-fixes": "Smol Fixes",
   "https://sp-mod.com/mod/3563/l96": "L96",
-  "https://sp-mod.com/mod/3562/smoker": "Smoker"
+  "https://sp-mod.com/mod/3562/smoker": "Smoker",
+  "https://sp-mod.com/mod/3578/akula": "Akula",
+  "https://sp-mod.com/mod/3577/sokl-leshy-leaf-suit": "SOKL Leshy Leaf Suit",
+  "https://sp-mod.com/mod/3575/raidrefcleaner": "RaidRefCleaner",
+  "https://sp-mod.com/mod/3574/voicelinesubtitles": "VoiceLineSubtitles",
+  "https://sp-mod.com/mod/3573/rshg-reloader": "RsHG Reloader"
  },
  "novos": [
+  {
+   "titulo": "RsHG Reloader",
+   "link": "https://sp-mod.com/mod/3573/rshg-reloader",
+   "data": "10/12/2026 02:12 UTC"
+  },
+  {
+   "titulo": "VoiceLineSubtitles",
+   "link": "https://sp-mod.com/mod/3574/voicelinesubtitles",
+   "data": "10/12/2026 02:12 UTC"
+  },
+  {
+   "titulo": "RaidRefCleaner",
+   "link": "https://sp-mod.com/mod/3575/raidrefcleaner",
+   "data": "10/12/2026 02:12 UTC"
+  },
+  {
+   "titulo": "SOKL Leshy Leaf Suit",
+   "link": "https://sp-mod.com/mod/3577/sokl-leshy-leaf-suit",
+   "data": "10/12/2026 02:12 UTC"
+  },
+  {
+   "titulo": "Akula",
+   "link": "https://sp-mod.com/mod/3578/akula",
+   "data": "10/12/2026 02:12 UTC"
+  },
   {
    "titulo": "Smoker",
    "link": "https://sp-mod.com/mod/3562/smoker",
@@ -576,32 +606,7 @@
    "titulo": "Hide Equipment Silhouette",
    "link": "https://sp-mod.com/mod/3524/hide-equipment-silhouette",
    "data": "04/12/2026 08:50 UTC"
-  },
-  {
-   "titulo": "SPT Speedups",
-   "link": "https://sp-mod.com/mod/3525/spt-speedups",
-   "data": "04/12/2026 08:50 UTC"
-  },
-  {
-   "titulo": "Satellite Overlay",
-   "link": "https://sp-mod.com/mod/3505/satellite-overlay",
-   "data": "03/12/2026 14:21 UTC"
-  },
-  {
-   "titulo": "M&IT",
-   "link": "https://sp-mod.com/mod/3514/mit",
-   "data": "03/12/2026 14:21 UTC"
-  },
-  {
-   "titulo": "Tushonka Combat Music",
-   "link": "https://sp-mod.com/mod/3515/tushonka-combat-music",
-   "data": "03/12/2026 14:21 UTC"
-  },
-  {
-   "titulo": "Magazine Ammo Info",
-   "link": "https://sp-mod.com/mod/3516/magazine-ammo-info",
-   "data": "03/12/2026 14:21 UTC"
   }
  ],
- "ultima_checagem": "09/12/2026 07:31 UTC"
+ "ultima_checagem": "10/12/2026 02:12 UTC"
 }
