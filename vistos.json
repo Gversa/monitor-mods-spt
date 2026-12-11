@@ -354,9 +354,39 @@
   "https://sp-mod.com/mod/3577/sokl-leshy-leaf-suit": "SOKL Leshy Leaf Suit",
   "https://sp-mod.com/mod/3575/raidrefcleaner": "RaidRefCleaner",
   "https://sp-mod.com/mod/3574/voicelinesubtitles": "VoiceLineSubtitles",
-  "https://sp-mod.com/mod/3573/rshg-reloader": "RsHG Reloader"
+  "https://sp-mod.com/mod/3573/rshg-reloader": "RsHG Reloader",
+  "https://sp-mod.com/mod/3584/wide-backpack-scroll": "Wide Backpack Scroll",
+  "https://sp-mod.com/mod/3583/offhand-flashlight": "Offhand Flashlight",
+  "https://sp-mod.com/mod/3582/volcanos-fontreplacer": "Volcano's FontReplacer",
+  "https://sp-mod.com/mod/3580/barrett-m98b": "Barrett M98B",
+  "https://sp-mod.com/mod/3579/outfit-manager": "Outfit Manager"
  },
  "novos": [
+  {
+   "titulo": "Outfit Manager",
+   "link": "https://sp-mod.com/mod/3579/outfit-manager",
+   "data": "11/12/2026 05:09 UTC"
+  },
+  {
+   "titulo": "Barrett M98B",
+   "link": "https://sp-mod.com/mod/3580/barrett-m98b",
+   "data": "11/12/2026 05:09 UTC"
+  },
+  {
+   "titulo": "Volcano's FontReplacer",
+   "link": "https://sp-mod.com/mod/3582/volcanos-fontreplacer",
+   "data": "11/12/2026 05:09 UTC"
+  },
+  {
+   "titulo": "Offhand Flashlight",
+   "link": "https://sp-mod.com/mod/3583/offhand-flashlight",
+   "data": "11/12/2026 05:09 UTC"
+  },
+  {
+   "titulo": "Wide Backpack Scroll",
+   "link": "https://sp-mod.com/mod/3584/wide-backpack-scroll",
+   "data": "11/12/2026 05:09 UTC"
+  },
   {
    "titulo": "RsHG Reloader",
    "link": "https://sp-mod.com/mod/3573/rshg-reloader",
@@ -581,32 +611,7 @@
    "titulo": "Tushonka BuyBack System",
    "link": "https://sp-mod.com/mod/3530/tushonka-buyback-system",
    "data": "04/12/2026 20:13 UTC"
-  },
-  {
-   "titulo": "Sharper Item Icons",
-   "link": "https://sp-mod.com/mod/3520/sharper-item-icons",
-   "data": "04/12/2026 08:50 UTC"
-  },
-  {
-   "titulo": "Clean Health Condition",
-   "link": "https://sp-mod.com/mod/3521/clean-health-condition",
-   "data": "04/12/2026 08:50 UTC"
-  },
-  {
-   "titulo": "Traktor Perks",
-   "link": "https://sp-mod.com/mod/3522/traktor-perks",
-   "data": "04/12/2026 08:50 UTC"
-  },
-  {
-   "titulo": "In-Raid Map (Field Tablet)",
-   "link": "https://sp-mod.com/mod/3523/in-raid-map-field-tablet",
-   "data": "04/12/2026 08:50 UTC"
-  },
-  {
-   "titulo": "Hide Equipment Silhouette",
-   "link": "https://sp-mod.com/mod/3524/hide-equipment-silhouette",
-   "data": "04/12/2026 08:50 UTC"
   }
  ],
- "ultima_checagem": "10/12/2026 02:12 UTC"
+ "ultima_checagem": "11/12/2026 05:09 UTC"
 }
