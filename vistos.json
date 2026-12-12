@@ -359,9 +359,21 @@
   "https://sp-mod.com/mod/3583/offhand-flashlight": "Offhand Flashlight",
   "https://sp-mod.com/mod/3582/volcanos-fontreplacer": "Volcano's FontReplacer",
   "https://sp-mod.com/mod/3580/barrett-m98b": "Barrett M98B",
-  "https://sp-mod.com/mod/3579/outfit-manager": "Outfit Manager"
+  "https://sp-mod.com/mod/3579/outfit-manager": "Outfit Manager",
+  "https://sp-mod.com/mod/3586/volcanos-subtitle": "Volcano's Subtitle",
+  "https://sp-mod.com/mod/3585/hawkss-m7-prisma-offensive": "Hawks's M7 Prisma Offensive"
  },
  "novos": [
+  {
+   "titulo": "Hawks's M7 Prisma Offensive",
+   "link": "https://sp-mod.com/mod/3585/hawkss-m7-prisma-offensive",
+   "data": "12/12/2026 04:58 UTC"
+  },
+  {
+   "titulo": "Volcano's Subtitle",
+   "link": "https://sp-mod.com/mod/3586/volcanos-subtitle",
+   "data": "12/12/2026 04:58 UTC"
+  },
   {
    "titulo": "Outfit Manager",
    "link": "https://sp-mod.com/mod/3579/outfit-manager",
@@ -601,17 +613,7 @@
    "titulo": "GOL",
    "link": "https://sp-mod.com/mod/3528/gol",
    "data": "04/12/2026 20:13 UTC"
-  },
-  {
-   "titulo": "Batteries Recharged",
-   "link": "https://sp-mod.com/mod/3529/batteries-recharged",
-   "data": "04/12/2026 20:13 UTC"
-  },
-  {
-   "titulo": "Tushonka BuyBack System",
-   "link": "https://sp-mod.com/mod/3530/tushonka-buyback-system",
-   "data": "04/12/2026 20:13 UTC"
   }
  ],
- "ultima_checagem": "11/12/2026 05:09 UTC"
+ "ultima_checagem": "12/12/2026 04:58 UTC"
 }
