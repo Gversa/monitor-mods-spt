@@ -361,9 +361,33 @@
   "https://sp-mod.com/mod/3580/barrett-m98b": "Barrett M98B",
   "https://sp-mod.com/mod/3579/outfit-manager": "Outfit Manager",
   "https://sp-mod.com/mod/3586/volcanos-subtitle": "Volcano's Subtitle",
-  "https://sp-mod.com/mod/3585/hawkss-m7-prisma-offensive": "Hawks's M7 Prisma Offensive"
+  "https://sp-mod.com/mod/3585/hawkss-m7-prisma-offensive": "Hawks's M7 Prisma Offensive",
+  "https://sp-mod.com/mod/3591/floppa": "Floppa",
+  "https://sp-mod.com/mod/3590/extended-mp7-mag": "Extended MP7 Mag",
+  "https://sp-mod.com/mod/3588/blissvip-spt-tool": "Bliss.vip (SPT Tool)",
+  "https://sp-mod.com/mod/3587/skipper-story-mode": "Skipper - Story Mode"
  },
  "novos": [
+  {
+   "titulo": "Skipper - Story Mode",
+   "link": "https://sp-mod.com/mod/3587/skipper-story-mode",
+   "data": "13/12/2026 03:46 UTC"
+  },
+  {
+   "titulo": "Bliss.vip (SPT Tool)",
+   "link": "https://sp-mod.com/mod/3588/blissvip-spt-tool",
+   "data": "13/12/2026 03:46 UTC"
+  },
+  {
+   "titulo": "Extended MP7 Mag",
+   "link": "https://sp-mod.com/mod/3590/extended-mp7-mag",
+   "data": "13/12/2026 03:46 UTC"
+  },
+  {
+   "titulo": "Floppa",
+   "link": "https://sp-mod.com/mod/3591/floppa",
+   "data": "13/12/2026 03:46 UTC"
+  },
   {
    "titulo": "Hawks's M7 Prisma Offensive",
    "link": "https://sp-mod.com/mod/3585/hawkss-m7-prisma-offensive",
@@ -593,27 +617,7 @@
    "titulo": "Live Gear Preview",
    "link": "https://sp-mod.com/mod/3543/live-gear-preview",
    "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "Hawks's Micro Draco Pistol",
-   "link": "https://sp-mod.com/mod/3531/hawkss-micro-draco-pistol",
-   "data": "05/12/2026 04:01 UTC"
-  },
-  {
-   "titulo": "Quest Checkmarks Redux",
-   "link": "https://sp-mod.com/mod/3526/quest-checkmarks-redux",
-   "data": "04/12/2026 20:13 UTC"
-  },
-  {
-   "titulo": "In-Raid Repair",
-   "link": "https://sp-mod.com/mod/3527/in-raid-repair",
-   "data": "04/12/2026 20:13 UTC"
-  },
-  {
-   "titulo": "GOL",
-   "link": "https://sp-mod.com/mod/3528/gol",
-   "data": "04/12/2026 20:13 UTC"
   }
  ],
- "ultima_checagem": "12/12/2026 04:58 UTC"
+ "ultima_checagem": "13/12/2026 03:46 UTC"
 }
