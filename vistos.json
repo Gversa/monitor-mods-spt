@@ -365,9 +365,27 @@
   "https://sp-mod.com/mod/3591/floppa": "Floppa",
   "https://sp-mod.com/mod/3590/extended-mp7-mag": "Extended MP7 Mag",
   "https://sp-mod.com/mod/3588/blissvip-spt-tool": "Bliss.vip (SPT Tool)",
-  "https://sp-mod.com/mod/3587/skipper-story-mode": "Skipper - Story Mode"
+  "https://sp-mod.com/mod/3587/skipper-story-mode": "Skipper - Story Mode",
+  "https://sp-mod.com/mod/3594/weapon-holstering": "Weapon Holstering",
+  "https://sp-mod.com/mod/3593/lightweight-quest-checkmarks": "Lightweight Quest Checkmarks",
+  "https://sp-mod.com/mod/3592/hideout-craft-tabs": "Hideout Craft Tabs"
  },
  "novos": [
+  {
+   "titulo": "Hideout Craft Tabs",
+   "link": "https://sp-mod.com/mod/3592/hideout-craft-tabs",
+   "data": "14/12/2026 03:06 UTC"
+  },
+  {
+   "titulo": "Lightweight Quest Checkmarks",
+   "link": "https://sp-mod.com/mod/3593/lightweight-quest-checkmarks",
+   "data": "14/12/2026 03:06 UTC"
+  },
+  {
+   "titulo": "Weapon Holstering",
+   "link": "https://sp-mod.com/mod/3594/weapon-holstering",
+   "data": "14/12/2026 03:06 UTC"
+  },
   {
    "titulo": "Skipper - Story Mode",
    "link": "https://sp-mod.com/mod/3587/skipper-story-mode",
@@ -602,22 +620,7 @@
    "titulo": "Training Day -> 16 Translations",
    "link": "https://sp-mod.com/mod/3538/training-day-16-translations",
    "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "Full Cost Insurance",
-   "link": "https://sp-mod.com/mod/3539/full-cost-insurance",
-   "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "Pinned Secure Container",
-   "link": "https://sp-mod.com/mod/3540/pinned-secure-container",
-   "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "Live Gear Preview",
-   "link": "https://sp-mod.com/mod/3543/live-gear-preview",
-   "data": "05/12/2026 19:47 UTC"
   }
  ],
- "ultima_checagem": "13/12/2026 03:46 UTC"
+ "ultima_checagem": "14/12/2026 03:06 UTC"
 }
