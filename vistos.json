@@ -368,9 +368,57 @@
   "https://sp-mod.com/mod/3587/skipper-story-mode": "Skipper - Story Mode",
   "https://sp-mod.com/mod/3594/weapon-holstering": "Weapon Holstering",
   "https://sp-mod.com/mod/3593/lightweight-quest-checkmarks": "Lightweight Quest Checkmarks",
-  "https://sp-mod.com/mod/3592/hideout-craft-tabs": "Hideout Craft Tabs"
+  "https://sp-mod.com/mod/3592/hideout-craft-tabs": "Hideout Craft Tabs",
+  "https://sp-mod.com/mod/3602/silly-cat-posters": "Silly Cat Posters",
+  "https://sp-mod.com/mod/3601/jacket-looter": "Jacket Looter",
+  "https://sp-mod.com/mod/3600/spt-plates-overhaul": "SPT P.L.A.T.E.S Overhaul",
+  "https://sp-mod.com/mod/3599/barrett-mrad": "Barrett-MRAD",
+  "https://sp-mod.com/mod/3598/non-expiring-trader-rewards": "Non Expiring Trader Rewards",
+  "https://sp-mod.com/mod/3597/full-repair-tool": "Full Repair Tool",
+  "https://sp-mod.com/mod/3596/send-item-limit": "Send Item Limit",
+  "https://sp-mod.com/mod/3595/spt-echo-launcher": "SPT ECHO Launcher"
  },
  "novos": [
+  {
+   "titulo": "SPT ECHO Launcher",
+   "link": "https://sp-mod.com/mod/3595/spt-echo-launcher",
+   "data": "15/12/2026 09:21 UTC"
+  },
+  {
+   "titulo": "Send Item Limit",
+   "link": "https://sp-mod.com/mod/3596/send-item-limit",
+   "data": "15/12/2026 09:21 UTC"
+  },
+  {
+   "titulo": "Full Repair Tool",
+   "link": "https://sp-mod.com/mod/3597/full-repair-tool",
+   "data": "15/12/2026 09:21 UTC"
+  },
+  {
+   "titulo": "Non Expiring Trader Rewards",
+   "link": "https://sp-mod.com/mod/3598/non-expiring-trader-rewards",
+   "data": "15/12/2026 09:21 UTC"
+  },
+  {
+   "titulo": "Barrett-MRAD",
+   "link": "https://sp-mod.com/mod/3599/barrett-mrad",
+   "data": "15/12/2026 09:21 UTC"
+  },
+  {
+   "titulo": "SPT P.L.A.T.E.S Overhaul",
+   "link": "https://sp-mod.com/mod/3600/spt-plates-overhaul",
+   "data": "15/12/2026 09:21 UTC"
+  },
+  {
+   "titulo": "Jacket Looter",
+   "link": "https://sp-mod.com/mod/3601/jacket-looter",
+   "data": "15/12/2026 09:21 UTC"
+  },
+  {
+   "titulo": "Silly Cat Posters",
+   "link": "https://sp-mod.com/mod/3602/silly-cat-posters",
+   "data": "15/12/2026 09:21 UTC"
+  },
   {
    "titulo": "Hideout Craft Tabs",
    "link": "https://sp-mod.com/mod/3592/hideout-craft-tabs",
@@ -580,47 +628,7 @@
    "titulo": "Telemetry",
    "link": "https://sp-mod.com/mod/3546/telemetry",
    "data": "06/12/2026 03:39 UTC"
-  },
-  {
-   "titulo": "Yet Another Optimization Nobody Asked For",
-   "link": "https://sp-mod.com/mod/3547/yet-another-optimization-nobody-asked-for",
-   "data": "06/12/2026 03:39 UTC"
-  },
-  {
-   "titulo": "The 9x39 Double Pack - OTs-12 & AK-9",
-   "link": "https://sp-mod.com/mod/3532/the-9x39-double-pack-ots-12-ak-9",
-   "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "Satellite Infil",
-   "link": "https://sp-mod.com/mod/3533/satellite-infil",
-   "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "Snowing Be Gone",
-   "link": "https://sp-mod.com/mod/3534/snowing-be-gone",
-   "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "Door Interrupt",
-   "link": "https://sp-mod.com/mod/3535/door-interrupt",
-   "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "No Sensitivity Debuff",
-   "link": "https://sp-mod.com/mod/3536/no-sensitivity-debuff",
-   "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "ahav4ik-ValVss",
-   "link": "https://sp-mod.com/mod/3537/ahav4ik-valvss",
-   "data": "05/12/2026 19:47 UTC"
-  },
-  {
-   "titulo": "Training Day -> 16 Translations",
-   "link": "https://sp-mod.com/mod/3538/training-day-16-translations",
-   "data": "05/12/2026 19:47 UTC"
   }
  ],
- "ultima_checagem": "14/12/2026 03:06 UTC"
+ "ultima_checagem": "15/12/2026 09:21 UTC"
 }
