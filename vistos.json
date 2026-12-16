@@ -379,9 +379,45 @@
   "https://sp-mod.com/mod/3595/spt-echo-launcher": "SPT ECHO Launcher",
   "https://sp-mod.com/mod/3607/nolimit-mining": "NoLimit Mining",
   "https://sp-mod.com/mod/3606/tylevos-tactical-service-control-20": "Tylevo's Tactical Service Control 2.0",
-  "https://sp-mod.com/mod/3604/after-raid-bullet-stats": "After Raid Bullet Stats"
+  "https://sp-mod.com/mod/3604/after-raid-bullet-stats": "After Raid Bullet Stats",
+  "https://sp-mod.com/mod/3612/scope-reticle-rescaler": "Scope Reticle Rescaler",
+  "https://sp-mod.com/mod/3611/c-clamp-grip": "C-Clamp Grip",
+  "https://sp-mod.com/mod/3610/devhaven": "DevHaven",
+  "https://sp-mod.com/mod/3609/btrdrivable": "BtrDrivable",
+  "https://sp-mod.com/mod/3608/dewardiandevs-moar-bagels-updated-to-416": "DewardianDev's MOAR + Bagels Updated to 4.1.6",
+  "https://sp-mod.com/mod/3605/viewmodel-snow": "Viewmodel Snow"
  },
  "novos": [
+  {
+   "titulo": "Viewmodel Snow",
+   "link": "https://sp-mod.com/mod/3605/viewmodel-snow",
+   "data": "16/12/2026 20:42 UTC"
+  },
+  {
+   "titulo": "DewardianDev's MOAR + Bagels Updated to 4.1.6",
+   "link": "https://sp-mod.com/mod/3608/dewardiandevs-moar-bagels-updated-to-416",
+   "data": "16/12/2026 20:42 UTC"
+  },
+  {
+   "titulo": "BtrDrivable",
+   "link": "https://sp-mod.com/mod/3609/btrdrivable",
+   "data": "16/12/2026 20:42 UTC"
+  },
+  {
+   "titulo": "DevHaven",
+   "link": "https://sp-mod.com/mod/3610/devhaven",
+   "data": "16/12/2026 20:42 UTC"
+  },
+  {
+   "titulo": "C-Clamp Grip",
+   "link": "https://sp-mod.com/mod/3611/c-clamp-grip",
+   "data": "16/12/2026 20:42 UTC"
+  },
+  {
+   "titulo": "Scope Reticle Rescaler",
+   "link": "https://sp-mod.com/mod/3612/scope-reticle-rescaler",
+   "data": "16/12/2026 20:42 UTC"
+  },
   {
    "titulo": "After Raid Bullet Stats",
    "link": "https://sp-mod.com/mod/3604/after-raid-bullet-stats",
@@ -601,37 +637,7 @@
    "titulo": "Loadout Check",
    "link": "https://sp-mod.com/mod/3561/loadout-check",
    "data": "08/12/2026 01:07 UTC"
-  },
-  {
-   "titulo": "Scope Glassplay",
-   "link": "https://sp-mod.com/mod/3555/scope-glassplay",
-   "data": "07/12/2026 03:57 UTC"
-  },
-  {
-   "titulo": "K-3PS-C",
-   "link": "https://sp-mod.com/mod/3549/k-3ps-c",
-   "data": "06/12/2026 19:46 UTC"
-  },
-  {
-   "titulo": "Panacea",
-   "link": "https://sp-mod.com/mod/3550/panacea",
-   "data": "06/12/2026 19:46 UTC"
-  },
-  {
-   "titulo": "Gun Pocket",
-   "link": "https://sp-mod.com/mod/3551/gun-pocket",
-   "data": "06/12/2026 19:46 UTC"
-  },
-  {
-   "titulo": "Quest Screen Optimization",
-   "link": "https://sp-mod.com/mod/3552/quest-screen-optimization",
-   "data": "06/12/2026 19:46 UTC"
-  },
-  {
-   "titulo": "Quest Screen UI",
-   "link": "https://sp-mod.com/mod/3553/quest-screen-ui",
-   "data": "06/12/2026 19:46 UTC"
   }
  ],
- "ultima_checagem": "16/12/2026 05:30 UTC"
+ "ultima_checagem": "16/12/2026 20:42 UTC"
 }
