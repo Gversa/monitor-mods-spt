@@ -376,9 +376,27 @@
   "https://sp-mod.com/mod/3598/non-expiring-trader-rewards": "Non Expiring Trader Rewards",
   "https://sp-mod.com/mod/3597/full-repair-tool": "Full Repair Tool",
   "https://sp-mod.com/mod/3596/send-item-limit": "Send Item Limit",
-  "https://sp-mod.com/mod/3595/spt-echo-launcher": "SPT ECHO Launcher"
+  "https://sp-mod.com/mod/3595/spt-echo-launcher": "SPT ECHO Launcher",
+  "https://sp-mod.com/mod/3607/nolimit-mining": "NoLimit Mining",
+  "https://sp-mod.com/mod/3606/tylevos-tactical-service-control-20": "Tylevo's Tactical Service Control 2.0",
+  "https://sp-mod.com/mod/3604/after-raid-bullet-stats": "After Raid Bullet Stats"
  },
  "novos": [
+  {
+   "titulo": "After Raid Bullet Stats",
+   "link": "https://sp-mod.com/mod/3604/after-raid-bullet-stats",
+   "data": "16/12/2026 05:30 UTC"
+  },
+  {
+   "titulo": "Tylevo's Tactical Service Control 2.0",
+   "link": "https://sp-mod.com/mod/3606/tylevos-tactical-service-control-20",
+   "data": "16/12/2026 05:30 UTC"
+  },
+  {
+   "titulo": "NoLimit Mining",
+   "link": "https://sp-mod.com/mod/3607/nolimit-mining",
+   "data": "16/12/2026 05:30 UTC"
+  },
   {
    "titulo": "SPT ECHO Launcher",
    "link": "https://sp-mod.com/mod/3595/spt-echo-launcher",
@@ -613,22 +631,7 @@
    "titulo": "Quest Screen UI",
    "link": "https://sp-mod.com/mod/3553/quest-screen-ui",
    "data": "06/12/2026 19:46 UTC"
-  },
-  {
-   "titulo": "Super Build",
-   "link": "https://sp-mod.com/mod/3554/super-build",
-   "data": "06/12/2026 19:46 UTC"
-  },
-  {
-   "titulo": "Engine Fixes",
-   "link": "https://sp-mod.com/mod/3544/engine-fixes",
-   "data": "06/12/2026 03:39 UTC"
-  },
-  {
-   "titulo": "Telemetry",
-   "link": "https://sp-mod.com/mod/3546/telemetry",
-   "data": "06/12/2026 03:39 UTC"
   }
  ],
- "ultima_checagem": "15/12/2026 09:21 UTC"
+ "ultima_checagem": "16/12/2026 05:30 UTC"
 }
