@@ -385,9 +385,21 @@
   "https://sp-mod.com/mod/3610/devhaven": "DevHaven",
   "https://sp-mod.com/mod/3609/btrdrivable": "BtrDrivable",
   "https://sp-mod.com/mod/3608/dewardiandevs-moar-bagels-updated-to-416": "DewardianDev's MOAR + Bagels Updated to 4.1.6",
-  "https://sp-mod.com/mod/3605/viewmodel-snow": "Viewmodel Snow"
+  "https://sp-mod.com/mod/3605/viewmodel-snow": "Viewmodel Snow",
+  "https://sp-mod.com/mod/3615/raidlootvalue": "RaidLootValue",
+  "https://sp-mod.com/mod/3613/claymores": "Claymores"
  },
  "novos": [
+  {
+   "titulo": "Claymores",
+   "link": "https://sp-mod.com/mod/3613/claymores",
+   "data": "17/12/2026 02:57 UTC"
+  },
+  {
+   "titulo": "RaidLootValue",
+   "link": "https://sp-mod.com/mod/3615/raidlootvalue",
+   "data": "17/12/2026 02:57 UTC"
+  },
   {
    "titulo": "Viewmodel Snow",
    "link": "https://sp-mod.com/mod/3605/viewmodel-snow",
@@ -627,17 +639,7 @@
    "titulo": "Hawks's SR‑3M Metal Gear Solid Δ",
    "link": "https://sp-mod.com/mod/3558/hawkss-sr3m-metal-gear-solid-d",
    "data": "08/12/2026 01:07 UTC"
-  },
-  {
-   "titulo": "Leave Containers Open",
-   "link": "https://sp-mod.com/mod/3560/leave-containers-open",
-   "data": "08/12/2026 01:07 UTC"
-  },
-  {
-   "titulo": "Loadout Check",
-   "link": "https://sp-mod.com/mod/3561/loadout-check",
-   "data": "08/12/2026 01:07 UTC"
   }
  ],
- "ultima_checagem": "16/12/2026 20:42 UTC"
+ "ultima_checagem": "17/12/2026 02:57 UTC"
 }
