@@ -387,9 +387,33 @@
   "https://sp-mod.com/mod/3608/dewardiandevs-moar-bagels-updated-to-416": "DewardianDev's MOAR + Bagels Updated to 4.1.6",
   "https://sp-mod.com/mod/3605/viewmodel-snow": "Viewmodel Snow",
   "https://sp-mod.com/mod/3615/raidlootvalue": "RaidLootValue",
-  "https://sp-mod.com/mod/3613/claymores": "Claymores"
+  "https://sp-mod.com/mod/3613/claymores": "Claymores",
+  "https://sp-mod.com/mod/3619/fix-bayonets": "FIX BAYONETS!",
+  "https://sp-mod.com/mod/3618/towerdefence": "TowerDefence",
+  "https://sp-mod.com/mod/3617/dr-ks-weapon-camos": "Dr. Ks Weapon Camos",
+  "https://sp-mod.com/mod/3616/peacekeeper-mk2-not-the-trader": "PeaceKeeper MK2 (not the trader)"
  },
  "novos": [
+  {
+   "titulo": "PeaceKeeper MK2 (not the trader)",
+   "link": "https://sp-mod.com/mod/3616/peacekeeper-mk2-not-the-trader",
+   "data": "17/12/2026 17:32 UTC"
+  },
+  {
+   "titulo": "Dr. Ks Weapon Camos",
+   "link": "https://sp-mod.com/mod/3617/dr-ks-weapon-camos",
+   "data": "17/12/2026 17:32 UTC"
+  },
+  {
+   "titulo": "TowerDefence",
+   "link": "https://sp-mod.com/mod/3618/towerdefence",
+   "data": "17/12/2026 17:32 UTC"
+  },
+  {
+   "titulo": "FIX BAYONETS!",
+   "link": "https://sp-mod.com/mod/3619/fix-bayonets",
+   "data": "17/12/2026 17:32 UTC"
+  },
   {
    "titulo": "Claymores",
    "link": "https://sp-mod.com/mod/3613/claymores",
@@ -619,27 +643,7 @@
    "titulo": "M1 Garand",
    "link": "https://sp-mod.com/mod/3571/m1-garand",
    "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "Mini Miyuki UI Hunter",
-   "link": "https://sp-mod.com/mod/3572/mini-miyuki-ui-hunter",
-   "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "Hawks's Colt C7 LSW",
-   "link": "https://sp-mod.com/mod/3556/hawkss-colt-c7-lsw",
-   "data": "08/12/2026 01:07 UTC"
-  },
-  {
-   "titulo": "SENTINEL MIN",
-   "link": "https://sp-mod.com/mod/3557/sentinel-min",
-   "data": "08/12/2026 01:07 UTC"
-  },
-  {
-   "titulo": "Hawks's SR‑3M Metal Gear Solid Δ",
-   "link": "https://sp-mod.com/mod/3558/hawkss-sr3m-metal-gear-solid-d",
-   "data": "08/12/2026 01:07 UTC"
   }
  ],
- "ultima_checagem": "17/12/2026 02:57 UTC"
+ "ultima_checagem": "17/12/2026 17:32 UTC"
 }
