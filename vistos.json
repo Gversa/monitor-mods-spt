@@ -391,9 +391,21 @@
   "https://sp-mod.com/mod/3619/fix-bayonets": "FIX BAYONETS!",
   "https://sp-mod.com/mod/3618/towerdefence": "TowerDefence",
   "https://sp-mod.com/mod/3617/dr-ks-weapon-camos": "Dr. Ks Weapon Camos",
-  "https://sp-mod.com/mod/3616/peacekeeper-mk2-not-the-trader": "PeaceKeeper MK2 (not the trader)"
+  "https://sp-mod.com/mod/3616/peacekeeper-mk2-not-the-trader": "PeaceKeeper MK2 (not the trader)",
+  "https://sp-mod.com/mod/3621/repair-all-equipped-button": "Repair All Equipped Button",
+  "https://sp-mod.com/mod/3620/finders-keepers": "Finders Keepers"
  },
  "novos": [
+  {
+   "titulo": "Finders Keepers",
+   "link": "https://sp-mod.com/mod/3620/finders-keepers",
+   "data": "17/12/2026 21:43 UTC"
+  },
+  {
+   "titulo": "Repair All Equipped Button",
+   "link": "https://sp-mod.com/mod/3621/repair-all-equipped-button",
+   "data": "17/12/2026 21:43 UTC"
+  },
   {
    "titulo": "PeaceKeeper MK2 (not the trader)",
    "link": "https://sp-mod.com/mod/3616/peacekeeper-mk2-not-the-trader",
@@ -633,17 +645,7 @@
    "titulo": "SPT Data Diff",
    "link": "https://sp-mod.com/mod/3568/spt-data-diff",
    "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "Atsuko's Dynamic Brutal Blood & Gore",
-   "link": "https://sp-mod.com/mod/3569/atsukos-dynamic-brutal-blood-gore",
-   "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "M1 Garand",
-   "link": "https://sp-mod.com/mod/3571/m1-garand",
-   "data": "08/12/2026 22:57 UTC"
   }
  ],
- "ultima_checagem": "17/12/2026 17:32 UTC"
+ "ultima_checagem": "17/12/2026 21:43 UTC"
 }
