@@ -394,9 +394,57 @@
   "https://sp-mod.com/mod/3616/peacekeeper-mk2-not-the-trader": "PeaceKeeper MK2 (not the trader)",
   "https://sp-mod.com/mod/3621/repair-all-equipped-button": "Repair All Equipped Button",
   "https://sp-mod.com/mod/3620/finders-keepers": "Finders Keepers",
-  "https://sp-mod.com/mod/3623/item-id-display": "Item ID Display"
+  "https://sp-mod.com/mod/3623/item-id-display": "Item ID Display",
+  "https://sp-mod.com/mod/3631/expansion-store-api-studio": "Expansion Store API + Studio",
+  "https://sp-mod.com/mod/3630/tarcoin-rewards": "TarCoin Rewards",
+  "https://sp-mod.com/mod/3629/expansion-store": "Expansion Store",
+  "https://sp-mod.com/mod/3628/hawkss-dp-12-shotgun": "Hawks's DP-12 Shotgun",
+  "https://sp-mod.com/mod/3627/duckium": "Duckium",
+  "https://sp-mod.com/mod/3626/hawkss-delta-ammunition": "Hawks's Delta Ammunition",
+  "https://sp-mod.com/mod/3625/qbu-202": "QBU-202",
+  "https://sp-mod.com/mod/3624/stash-mod-manager": "Stash Mod Manager"
  },
  "novos": [
+  {
+   "titulo": "Stash Mod Manager",
+   "link": "https://sp-mod.com/mod/3624/stash-mod-manager",
+   "data": "19/12/2026 16:26 UTC"
+  },
+  {
+   "titulo": "QBU-202",
+   "link": "https://sp-mod.com/mod/3625/qbu-202",
+   "data": "19/12/2026 16:26 UTC"
+  },
+  {
+   "titulo": "Hawks's Delta Ammunition",
+   "link": "https://sp-mod.com/mod/3626/hawkss-delta-ammunition",
+   "data": "19/12/2026 16:26 UTC"
+  },
+  {
+   "titulo": "Duckium",
+   "link": "https://sp-mod.com/mod/3627/duckium",
+   "data": "19/12/2026 16:26 UTC"
+  },
+  {
+   "titulo": "Hawks's DP-12 Shotgun",
+   "link": "https://sp-mod.com/mod/3628/hawkss-dp-12-shotgun",
+   "data": "19/12/2026 16:26 UTC"
+  },
+  {
+   "titulo": "Expansion Store",
+   "link": "https://sp-mod.com/mod/3629/expansion-store",
+   "data": "19/12/2026 16:26 UTC"
+  },
+  {
+   "titulo": "TarCoin Rewards",
+   "link": "https://sp-mod.com/mod/3630/tarcoin-rewards",
+   "data": "19/12/2026 16:26 UTC"
+  },
+  {
+   "titulo": "Expansion Store API + Studio",
+   "link": "https://sp-mod.com/mod/3631/expansion-store-api-studio",
+   "data": "19/12/2026 16:26 UTC"
+  },
   {
    "titulo": "Item ID Display",
    "link": "https://sp-mod.com/mod/3623/item-id-display",
@@ -606,47 +654,7 @@
    "titulo": "VoiceLineSubtitles",
    "link": "https://sp-mod.com/mod/3574/voicelinesubtitles",
    "data": "10/12/2026 02:12 UTC"
-  },
-  {
-   "titulo": "RaidRefCleaner",
-   "link": "https://sp-mod.com/mod/3575/raidrefcleaner",
-   "data": "10/12/2026 02:12 UTC"
-  },
-  {
-   "titulo": "SOKL Leshy Leaf Suit",
-   "link": "https://sp-mod.com/mod/3577/sokl-leshy-leaf-suit",
-   "data": "10/12/2026 02:12 UTC"
-  },
-  {
-   "titulo": "Akula",
-   "link": "https://sp-mod.com/mod/3578/akula",
-   "data": "10/12/2026 02:12 UTC"
-  },
-  {
-   "titulo": "Smoker",
-   "link": "https://sp-mod.com/mod/3562/smoker",
-   "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "L96",
-   "link": "https://sp-mod.com/mod/3563/l96",
-   "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "Smol Fixes",
-   "link": "https://sp-mod.com/mod/3564/smol-fixes",
-   "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "FrameSweep",
-   "link": "https://sp-mod.com/mod/3565/framesweep",
-   "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "Hawks's Ash-12 HVK Double Barrel Conversion Kit",
-   "link": "https://sp-mod.com/mod/3566/hawkss-ash-12-hvk-double-barrel-conversion-kit",
-   "data": "08/12/2026 22:57 UTC"
   }
  ],
- "ultima_checagem": "19/12/2026 01:51 UTC"
+ "ultima_checagem": "19/12/2026 16:26 UTC"
 }
