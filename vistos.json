@@ -402,9 +402,15 @@
   "https://sp-mod.com/mod/3627/duckium": "Duckium",
   "https://sp-mod.com/mod/3626/hawkss-delta-ammunition": "Hawks's Delta Ammunition",
   "https://sp-mod.com/mod/3625/qbu-202": "QBU-202",
-  "https://sp-mod.com/mod/3624/stash-mod-manager": "Stash Mod Manager"
+  "https://sp-mod.com/mod/3624/stash-mod-manager": "Stash Mod Manager",
+  "https://sp-mod.com/mod/3632/vitalis-hud": "Vitalis HUD"
  },
  "novos": [
+  {
+   "titulo": "Vitalis HUD",
+   "link": "https://sp-mod.com/mod/3632/vitalis-hud",
+   "data": "19/12/2026 20:48 UTC"
+  },
   {
    "titulo": "Stash Mod Manager",
    "link": "https://sp-mod.com/mod/3624/stash-mod-manager",
@@ -649,12 +655,7 @@
    "titulo": "RsHG Reloader",
    "link": "https://sp-mod.com/mod/3573/rshg-reloader",
    "data": "10/12/2026 02:12 UTC"
-  },
-  {
-   "titulo": "VoiceLineSubtitles",
-   "link": "https://sp-mod.com/mod/3574/voicelinesubtitles",
-   "data": "10/12/2026 02:12 UTC"
   }
  ],
- "ultima_checagem": "19/12/2026 16:26 UTC"
+ "ultima_checagem": "19/12/2026 20:48 UTC"
 }
