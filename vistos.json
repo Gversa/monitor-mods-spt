@@ -393,9 +393,15 @@
   "https://sp-mod.com/mod/3617/dr-ks-weapon-camos": "Dr. Ks Weapon Camos",
   "https://sp-mod.com/mod/3616/peacekeeper-mk2-not-the-trader": "PeaceKeeper MK2 (not the trader)",
   "https://sp-mod.com/mod/3621/repair-all-equipped-button": "Repair All Equipped Button",
-  "https://sp-mod.com/mod/3620/finders-keepers": "Finders Keepers"
+  "https://sp-mod.com/mod/3620/finders-keepers": "Finders Keepers",
+  "https://sp-mod.com/mod/3623/item-id-display": "Item ID Display"
  },
  "novos": [
+  {
+   "titulo": "Item ID Display",
+   "link": "https://sp-mod.com/mod/3623/item-id-display",
+   "data": "19/12/2026 01:51 UTC"
+  },
   {
    "titulo": "Finders Keepers",
    "link": "https://sp-mod.com/mod/3620/finders-keepers",
@@ -640,12 +646,7 @@
    "titulo": "Hawks's Ash-12 HVK Double Barrel Conversion Kit",
    "link": "https://sp-mod.com/mod/3566/hawkss-ash-12-hvk-double-barrel-conversion-kit",
    "data": "08/12/2026 22:57 UTC"
-  },
-  {
-   "titulo": "SPT Data Diff",
-   "link": "https://sp-mod.com/mod/3568/spt-data-diff",
-   "data": "08/12/2026 22:57 UTC"
   }
  ],
- "ultima_checagem": "18/12/2026 21:30 UTC"
+ "ultima_checagem": "19/12/2026 01:51 UTC"
 }
