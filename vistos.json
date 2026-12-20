@@ -409,9 +409,15 @@
   "https://sp-mod.com/mod/3639/hawkss-french-classique-arsenal-wwi": "Hawks's French Classique arsenal (WWI)",
   "https://sp-mod.com/mod/3638/tushonka-kot-beach-live-style-season-battle-pass": "Tushonka Kot Beach - Live-style Season & Battle Pass",
   "https://sp-mod.com/mod/3636/mipmap-manager": "Mipmap Manager",
-  "https://sp-mod.com/mod/3635/testblitss-g52-flash-shieldrainbow-six": "【test】Blits‘s ’G52 Flash shield（rainbow six）"
+  "https://sp-mod.com/mod/3635/testblitss-g52-flash-shieldrainbow-six": "【test】Blits‘s ’G52 Flash shield（rainbow six）",
+  "https://sp-mod.com/mod/3641/hideout-shopping-list": "Hideout Shopping List"
  },
  "novos": [
+  {
+   "titulo": "Hideout Shopping List",
+   "link": "https://sp-mod.com/mod/3641/hideout-shopping-list",
+   "data": "20/12/2026 20:59 UTC"
+  },
   {
    "titulo": "【test】Blits‘s ’G52 Flash shield（rainbow six）",
    "link": "https://sp-mod.com/mod/3635/testblitss-g52-flash-shieldrainbow-six",
@@ -656,12 +662,7 @@
    "titulo": "Hawks's M7 Prisma Offensive",
    "link": "https://sp-mod.com/mod/3585/hawkss-m7-prisma-offensive",
    "data": "12/12/2026 04:58 UTC"
-  },
-  {
-   "titulo": "Volcano's Subtitle",
-   "link": "https://sp-mod.com/mod/3586/volcanos-subtitle",
-   "data": "12/12/2026 04:58 UTC"
   }
  ],
- "ultima_checagem": "20/12/2026 16:42 UTC"
+ "ultima_checagem": "20/12/2026 20:59 UTC"
 }
