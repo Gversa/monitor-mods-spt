@@ -404,9 +404,39 @@
   "https://sp-mod.com/mod/3625/qbu-202": "QBU-202",
   "https://sp-mod.com/mod/3624/stash-mod-manager": "Stash Mod Manager",
   "https://sp-mod.com/mod/3632/vitalis-hud": "Vitalis HUD",
-  "https://sp-mod.com/mod/3633/dad-gamer-mode-417": "Dad Gamer Mode - 4.1.7"
+  "https://sp-mod.com/mod/3633/dad-gamer-mode-417": "Dad Gamer Mode - 4.1.7",
+  "https://sp-mod.com/mod/3640/dynamic-backpacks": "Dynamic Backpacks",
+  "https://sp-mod.com/mod/3639/hawkss-french-classique-arsenal-wwi": "Hawks's French Classique arsenal (WWI)",
+  "https://sp-mod.com/mod/3638/tushonka-kot-beach-live-style-season-battle-pass": "Tushonka Kot Beach - Live-style Season & Battle Pass",
+  "https://sp-mod.com/mod/3636/mipmap-manager": "Mipmap Manager",
+  "https://sp-mod.com/mod/3635/testblitss-g52-flash-shieldrainbow-six": "【test】Blits‘s ’G52 Flash shield（rainbow six）"
  },
  "novos": [
+  {
+   "titulo": "【test】Blits‘s ’G52 Flash shield（rainbow six）",
+   "link": "https://sp-mod.com/mod/3635/testblitss-g52-flash-shieldrainbow-six",
+   "data": "20/12/2026 16:42 UTC"
+  },
+  {
+   "titulo": "Mipmap Manager",
+   "link": "https://sp-mod.com/mod/3636/mipmap-manager",
+   "data": "20/12/2026 16:42 UTC"
+  },
+  {
+   "titulo": "Tushonka Kot Beach - Live-style Season & Battle Pass",
+   "link": "https://sp-mod.com/mod/3638/tushonka-kot-beach-live-style-season-battle-pass",
+   "data": "20/12/2026 16:42 UTC"
+  },
+  {
+   "titulo": "Hawks's French Classique arsenal (WWI)",
+   "link": "https://sp-mod.com/mod/3639/hawkss-french-classique-arsenal-wwi",
+   "data": "20/12/2026 16:42 UTC"
+  },
+  {
+   "titulo": "Dynamic Backpacks",
+   "link": "https://sp-mod.com/mod/3640/dynamic-backpacks",
+   "data": "20/12/2026 16:42 UTC"
+  },
   {
    "titulo": "Dad Gamer Mode - 4.1.7",
    "link": "https://sp-mod.com/mod/3633/dad-gamer-mode-417",
@@ -631,32 +661,7 @@
    "titulo": "Volcano's Subtitle",
    "link": "https://sp-mod.com/mod/3586/volcanos-subtitle",
    "data": "12/12/2026 04:58 UTC"
-  },
-  {
-   "titulo": "Outfit Manager",
-   "link": "https://sp-mod.com/mod/3579/outfit-manager",
-   "data": "11/12/2026 05:09 UTC"
-  },
-  {
-   "titulo": "Barrett M98B",
-   "link": "https://sp-mod.com/mod/3580/barrett-m98b",
-   "data": "11/12/2026 05:09 UTC"
-  },
-  {
-   "titulo": "Volcano's FontReplacer",
-   "link": "https://sp-mod.com/mod/3582/volcanos-fontreplacer",
-   "data": "11/12/2026 05:09 UTC"
-  },
-  {
-   "titulo": "Offhand Flashlight",
-   "link": "https://sp-mod.com/mod/3583/offhand-flashlight",
-   "data": "11/12/2026 05:09 UTC"
-  },
-  {
-   "titulo": "Wide Backpack Scroll",
-   "link": "https://sp-mod.com/mod/3584/wide-backpack-scroll",
-   "data": "11/12/2026 05:09 UTC"
   }
  ],
- "ultima_checagem": "20/12/2026 01:38 UTC"
+ "ultima_checagem": "20/12/2026 16:42 UTC"
 }
