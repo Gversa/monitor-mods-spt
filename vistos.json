@@ -403,9 +403,15 @@
   "https://sp-mod.com/mod/3626/hawkss-delta-ammunition": "Hawks's Delta Ammunition",
   "https://sp-mod.com/mod/3625/qbu-202": "QBU-202",
   "https://sp-mod.com/mod/3624/stash-mod-manager": "Stash Mod Manager",
-  "https://sp-mod.com/mod/3632/vitalis-hud": "Vitalis HUD"
+  "https://sp-mod.com/mod/3632/vitalis-hud": "Vitalis HUD",
+  "https://sp-mod.com/mod/3633/dad-gamer-mode-417": "Dad Gamer Mode - 4.1.7"
  },
  "novos": [
+  {
+   "titulo": "Dad Gamer Mode - 4.1.7",
+   "link": "https://sp-mod.com/mod/3633/dad-gamer-mode-417",
+   "data": "20/12/2026 01:38 UTC"
+  },
   {
    "titulo": "Vitalis HUD",
    "link": "https://sp-mod.com/mod/3632/vitalis-hud",
@@ -650,12 +656,7 @@
    "titulo": "Wide Backpack Scroll",
    "link": "https://sp-mod.com/mod/3584/wide-backpack-scroll",
    "data": "11/12/2026 05:09 UTC"
-  },
-  {
-   "titulo": "RsHG Reloader",
-   "link": "https://sp-mod.com/mod/3573/rshg-reloader",
-   "data": "10/12/2026 02:12 UTC"
   }
  ],
- "ultima_checagem": "19/12/2026 20:48 UTC"
+ "ultima_checagem": "20/12/2026 01:38 UTC"
 }
