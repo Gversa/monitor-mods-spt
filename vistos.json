@@ -417,9 +417,15 @@
   "https://sp-mod.com/mod/3645/schrodingers-raid": "Schrödinger's Raid",
   "https://sp-mod.com/mod/3644/hawkss-leon-kennedys-rsh-12-requiem": "Hawks's (Leon Kennedy's) Rsh-12 'Requiem'",
   "https://sp-mod.com/mod/3643/retextured-scopes-black": "Retextured Scopes - Black",
-  "https://sp-mod.com/mod/3642/lifeforcesense-detect-nearby-bots": "LifeForceSense - Detect nearby bots"
+  "https://sp-mod.com/mod/3642/lifeforcesense-detect-nearby-bots": "LifeForceSense - Detect nearby bots",
+  "https://sp-mod.com/mod/3651/dynamic-destruction": "Dynamic Destruction"
  },
  "novos": [
+  {
+   "titulo": "Dynamic Destruction",
+   "link": "https://sp-mod.com/mod/3651/dynamic-destruction",
+   "data": "22/12/2026 03:39 UTC"
+  },
   {
    "titulo": "LifeForceSense - Detect nearby bots",
    "link": "https://sp-mod.com/mod/3642/lifeforcesense-detect-nearby-bots",
@@ -664,12 +670,7 @@
    "titulo": "Silly Cat Posters",
    "link": "https://sp-mod.com/mod/3602/silly-cat-posters",
    "data": "15/12/2026 09:21 UTC"
-  },
-  {
-   "titulo": "Hideout Craft Tabs",
-   "link": "https://sp-mod.com/mod/3592/hideout-craft-tabs",
-   "data": "14/12/2026 03:06 UTC"
   }
  ],
- "ultima_checagem": "21/12/2026 20:42 UTC"
+ "ultima_checagem": "22/12/2026 03:39 UTC"
 }
