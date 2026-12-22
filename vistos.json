@@ -418,9 +418,69 @@
   "https://sp-mod.com/mod/3644/hawkss-leon-kennedys-rsh-12-requiem": "Hawks's (Leon Kennedy's) Rsh-12 'Requiem'",
   "https://sp-mod.com/mod/3643/retextured-scopes-black": "Retextured Scopes - Black",
   "https://sp-mod.com/mod/3642/lifeforcesense-detect-nearby-bots": "LifeForceSense - Detect nearby bots",
-  "https://sp-mod.com/mod/3651/dynamic-destruction": "Dynamic Destruction"
+  "https://sp-mod.com/mod/3651/dynamic-destruction": "Dynamic Destruction",
+  "https://sp-mod.com/mod/3664/xprates": "XPRates",
+  "https://sp-mod.com/mod/3663/spt-launcher-nikita-edition": "SPT Launcher Nikita edition",
+  "https://sp-mod.com/mod/3661/spt-auth-launcher": "SPT AUTH Launcher",
+  "https://sp-mod.com/mod/3660/tacticalpins": "TacticalPins",
+  "https://sp-mod.com/mod/3659/spt-auth": "SPT AUTH",
+  "https://sp-mod.com/mod/3658/spt-il2cpp-doctor": "SPT IL2CPP Doctor",
+  "https://sp-mod.com/mod/3657/ui-cleanup": "UI Cleanup",
+  "https://sp-mod.com/mod/3656/remove-menu-ambience": "Remove Menu Ambience",
+  "https://sp-mod.com/mod/3649/classic-maps": "Classic Maps",
+  "https://sp-mod.com/mod/3634/menu-bypass": "Menu Bypass"
  },
  "novos": [
+  {
+   "titulo": "Menu Bypass",
+   "link": "https://sp-mod.com/mod/3634/menu-bypass",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "Classic Maps",
+   "link": "https://sp-mod.com/mod/3649/classic-maps",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "Remove Menu Ambience",
+   "link": "https://sp-mod.com/mod/3656/remove-menu-ambience",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "UI Cleanup",
+   "link": "https://sp-mod.com/mod/3657/ui-cleanup",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "SPT IL2CPP Doctor",
+   "link": "https://sp-mod.com/mod/3658/spt-il2cpp-doctor",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "SPT AUTH",
+   "link": "https://sp-mod.com/mod/3659/spt-auth",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "TacticalPins",
+   "link": "https://sp-mod.com/mod/3660/tacticalpins",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "SPT AUTH Launcher",
+   "link": "https://sp-mod.com/mod/3661/spt-auth-launcher",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "SPT Launcher Nikita edition",
+   "link": "https://sp-mod.com/mod/3663/spt-launcher-nikita-edition",
+   "data": "22/12/2026 18:39 UTC"
+  },
+  {
+   "titulo": "XPRates",
+   "link": "https://sp-mod.com/mod/3664/xprates",
+   "data": "22/12/2026 18:39 UTC"
+  },
   {
    "titulo": "Dynamic Destruction",
    "link": "https://sp-mod.com/mod/3651/dynamic-destruction",
@@ -620,57 +680,7 @@
    "titulo": "After Raid Bullet Stats",
    "link": "https://sp-mod.com/mod/3604/after-raid-bullet-stats",
    "data": "16/12/2026 05:30 UTC"
-  },
-  {
-   "titulo": "Tylevo's Tactical Service Control 2.0",
-   "link": "https://sp-mod.com/mod/3606/tylevos-tactical-service-control-20",
-   "data": "16/12/2026 05:30 UTC"
-  },
-  {
-   "titulo": "NoLimit Mining",
-   "link": "https://sp-mod.com/mod/3607/nolimit-mining",
-   "data": "16/12/2026 05:30 UTC"
-  },
-  {
-   "titulo": "SPT ECHO Launcher",
-   "link": "https://sp-mod.com/mod/3595/spt-echo-launcher",
-   "data": "15/12/2026 09:21 UTC"
-  },
-  {
-   "titulo": "Send Item Limit",
-   "link": "https://sp-mod.com/mod/3596/send-item-limit",
-   "data": "15/12/2026 09:21 UTC"
-  },
-  {
-   "titulo": "Full Repair Tool",
-   "link": "https://sp-mod.com/mod/3597/full-repair-tool",
-   "data": "15/12/2026 09:21 UTC"
-  },
-  {
-   "titulo": "Non Expiring Trader Rewards",
-   "link": "https://sp-mod.com/mod/3598/non-expiring-trader-rewards",
-   "data": "15/12/2026 09:21 UTC"
-  },
-  {
-   "titulo": "Barrett-MRAD",
-   "link": "https://sp-mod.com/mod/3599/barrett-mrad",
-   "data": "15/12/2026 09:21 UTC"
-  },
-  {
-   "titulo": "SPT P.L.A.T.E.S Overhaul",
-   "link": "https://sp-mod.com/mod/3600/spt-plates-overhaul",
-   "data": "15/12/2026 09:21 UTC"
-  },
-  {
-   "titulo": "Jacket Looter",
-   "link": "https://sp-mod.com/mod/3601/jacket-looter",
-   "data": "15/12/2026 09:21 UTC"
-  },
-  {
-   "titulo": "Silly Cat Posters",
-   "link": "https://sp-mod.com/mod/3602/silly-cat-posters",
-   "data": "15/12/2026 09:21 UTC"
   }
  ],
- "ultima_checagem": "22/12/2026 03:39 UTC"
+ "ultima_checagem": "22/12/2026 18:39 UTC"
 }
