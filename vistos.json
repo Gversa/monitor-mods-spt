@@ -433,9 +433,75 @@
   "https://sp-mod.com/mod/3670/spt-auth-for-linux": "SPT AUTH for Linux",
   "https://sp-mod.com/mod/3669/seasons-restored": "Seasons Restored",
   "https://sp-mod.com/mod/3667/better-loot-tables": "Better Loot Tables",
-  "https://sp-mod.com/mod/3666/bosses-have-tarcoins": "Bosses Have TarCoins"
+  "https://sp-mod.com/mod/3666/bosses-have-tarcoins": "Bosses Have TarCoins",
+  "https://sp-mod.com/mod/3688/native-frame-generation": "Native Frame Generation",
+  "https://sp-mod.com/mod/3685/tidy-stash": "Tidy Stash",
+  "https://sp-mod.com/mod/3683/league-unlocker": "League Unlocker",
+  "https://sp-mod.com/mod/3682/smart-sort": "Smart Sort",
+  "https://sp-mod.com/mod/3681/max-durability-repair": "Max Durability Repair",
+  "https://sp-mod.com/mod/3680/icebreaker-access": "Icebreaker Access",
+  "https://sp-mod.com/mod/3678/god-mode-plus": "God Mode Plus",
+  "https://sp-mod.com/mod/3677/spt-auth-launcher-for-linux": "SPT AUTH Launcher for Linux",
+  "https://sp-mod.com/mod/3676/no-pmc-truce": "No Pmc Truce",
+  "https://sp-mod.com/mod/3675/simpleextendedraidtime": "SimpleExtendedRaidTime",
+  "https://sp-mod.com/mod/3674/seasonal-character": "Seasonal Character"
  },
  "novos": [
+  {
+   "titulo": "Seasonal Character",
+   "link": "https://sp-mod.com/mod/3674/seasonal-character",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "SimpleExtendedRaidTime",
+   "link": "https://sp-mod.com/mod/3675/simpleextendedraidtime",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "No Pmc Truce",
+   "link": "https://sp-mod.com/mod/3676/no-pmc-truce",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "SPT AUTH Launcher for Linux",
+   "link": "https://sp-mod.com/mod/3677/spt-auth-launcher-for-linux",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "God Mode Plus",
+   "link": "https://sp-mod.com/mod/3678/god-mode-plus",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "Icebreaker Access",
+   "link": "https://sp-mod.com/mod/3680/icebreaker-access",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "Max Durability Repair",
+   "link": "https://sp-mod.com/mod/3681/max-durability-repair",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "Smart Sort",
+   "link": "https://sp-mod.com/mod/3682/smart-sort",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "League Unlocker",
+   "link": "https://sp-mod.com/mod/3683/league-unlocker",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "Tidy Stash",
+   "link": "https://sp-mod.com/mod/3685/tidy-stash",
+   "data": "23/12/2026 18:34 UTC"
+  },
+  {
+   "titulo": "Native Frame Generation",
+   "link": "https://sp-mod.com/mod/3688/native-frame-generation",
+   "data": "23/12/2026 18:34 UTC"
+  },
   {
    "titulo": "Bosses Have TarCoins",
    "link": "https://sp-mod.com/mod/3666/bosses-have-tarcoins",
@@ -630,62 +696,7 @@
    "titulo": "Expansion Store API + Studio",
    "link": "https://sp-mod.com/mod/3631/expansion-store-api-studio",
    "data": "19/12/2026 16:26 UTC"
-  },
-  {
-   "titulo": "Item ID Display",
-   "link": "https://sp-mod.com/mod/3623/item-id-display",
-   "data": "19/12/2026 01:51 UTC"
-  },
-  {
-   "titulo": "Finders Keepers",
-   "link": "https://sp-mod.com/mod/3620/finders-keepers",
-   "data": "17/12/2026 21:43 UTC"
-  },
-  {
-   "titulo": "Repair All Equipped Button",
-   "link": "https://sp-mod.com/mod/3621/repair-all-equipped-button",
-   "data": "17/12/2026 21:43 UTC"
-  },
-  {
-   "titulo": "PeaceKeeper MK2 (not the trader)",
-   "link": "https://sp-mod.com/mod/3616/peacekeeper-mk2-not-the-trader",
-   "data": "17/12/2026 17:32 UTC"
-  },
-  {
-   "titulo": "Dr. Ks Weapon Camos",
-   "link": "https://sp-mod.com/mod/3617/dr-ks-weapon-camos",
-   "data": "17/12/2026 17:32 UTC"
-  },
-  {
-   "titulo": "TowerDefence",
-   "link": "https://sp-mod.com/mod/3618/towerdefence",
-   "data": "17/12/2026 17:32 UTC"
-  },
-  {
-   "titulo": "FIX BAYONETS!",
-   "link": "https://sp-mod.com/mod/3619/fix-bayonets",
-   "data": "17/12/2026 17:32 UTC"
-  },
-  {
-   "titulo": "Claymores",
-   "link": "https://sp-mod.com/mod/3613/claymores",
-   "data": "17/12/2026 02:57 UTC"
-  },
-  {
-   "titulo": "RaidLootValue",
-   "link": "https://sp-mod.com/mod/3615/raidlootvalue",
-   "data": "17/12/2026 02:57 UTC"
-  },
-  {
-   "titulo": "Viewmodel Snow",
-   "link": "https://sp-mod.com/mod/3605/viewmodel-snow",
-   "data": "16/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "DewardianDev's MOAR + Bagels Updated to 4.1.6",
-   "link": "https://sp-mod.com/mod/3608/dewardiandevs-moar-bagels-updated-to-416",
-   "data": "16/12/2026 20:42 UTC"
   }
  ],
- "ultima_checagem": "23/12/2026 03:01 UTC"
+ "ultima_checagem": "23/12/2026 18:34 UTC"
 }
