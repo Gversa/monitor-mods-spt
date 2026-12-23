@@ -428,9 +428,39 @@
   "https://sp-mod.com/mod/3657/ui-cleanup": "UI Cleanup",
   "https://sp-mod.com/mod/3656/remove-menu-ambience": "Remove Menu Ambience",
   "https://sp-mod.com/mod/3649/classic-maps": "Classic Maps",
-  "https://sp-mod.com/mod/3634/menu-bypass": "Menu Bypass"
+  "https://sp-mod.com/mod/3634/menu-bypass": "Menu Bypass",
+  "https://sp-mod.com/mod/3672/sages-tutorial-tweaks": "Sage's Tutorial Tweaks",
+  "https://sp-mod.com/mod/3670/spt-auth-for-linux": "SPT AUTH for Linux",
+  "https://sp-mod.com/mod/3669/seasons-restored": "Seasons Restored",
+  "https://sp-mod.com/mod/3667/better-loot-tables": "Better Loot Tables",
+  "https://sp-mod.com/mod/3666/bosses-have-tarcoins": "Bosses Have TarCoins"
  },
  "novos": [
+  {
+   "titulo": "Bosses Have TarCoins",
+   "link": "https://sp-mod.com/mod/3666/bosses-have-tarcoins",
+   "data": "23/12/2026 03:01 UTC"
+  },
+  {
+   "titulo": "Better Loot Tables",
+   "link": "https://sp-mod.com/mod/3667/better-loot-tables",
+   "data": "23/12/2026 03:01 UTC"
+  },
+  {
+   "titulo": "Seasons Restored",
+   "link": "https://sp-mod.com/mod/3669/seasons-restored",
+   "data": "23/12/2026 03:01 UTC"
+  },
+  {
+   "titulo": "SPT AUTH for Linux",
+   "link": "https://sp-mod.com/mod/3670/spt-auth-for-linux",
+   "data": "23/12/2026 03:01 UTC"
+  },
+  {
+   "titulo": "Sage's Tutorial Tweaks",
+   "link": "https://sp-mod.com/mod/3672/sages-tutorial-tweaks",
+   "data": "23/12/2026 03:01 UTC"
+  },
   {
    "titulo": "Menu Bypass",
    "link": "https://sp-mod.com/mod/3634/menu-bypass",
@@ -655,32 +685,7 @@
    "titulo": "DewardianDev's MOAR + Bagels Updated to 4.1.6",
    "link": "https://sp-mod.com/mod/3608/dewardiandevs-moar-bagels-updated-to-416",
    "data": "16/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "BtrDrivable",
-   "link": "https://sp-mod.com/mod/3609/btrdrivable",
-   "data": "16/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "DevHaven",
-   "link": "https://sp-mod.com/mod/3610/devhaven",
-   "data": "16/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "C-Clamp Grip",
-   "link": "https://sp-mod.com/mod/3611/c-clamp-grip",
-   "data": "16/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "Scope Reticle Rescaler",
-   "link": "https://sp-mod.com/mod/3612/scope-reticle-rescaler",
-   "data": "16/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "After Raid Bullet Stats",
-   "link": "https://sp-mod.com/mod/3604/after-raid-bullet-stats",
-   "data": "16/12/2026 05:30 UTC"
   }
  ],
- "ultima_checagem": "22/12/2026 18:39 UTC"
+ "ultima_checagem": "23/12/2026 03:01 UTC"
 }
