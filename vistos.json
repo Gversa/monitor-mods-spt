@@ -444,9 +444,39 @@
   "https://sp-mod.com/mod/3677/spt-auth-launcher-for-linux": "SPT AUTH Launcher for Linux",
   "https://sp-mod.com/mod/3676/no-pmc-truce": "No Pmc Truce",
   "https://sp-mod.com/mod/3675/simpleextendedraidtime": "SimpleExtendedRaidTime",
-  "https://sp-mod.com/mod/3674/seasonal-character": "Seasonal Character"
+  "https://sp-mod.com/mod/3674/seasonal-character": "Seasonal Character",
+  "https://sp-mod.com/mod/3694/quick-search": "Quick Search",
+  "https://sp-mod.com/mod/3693/vital-surgery": "Vital Surgery",
+  "https://sp-mod.com/mod/3692/bossforce-enforce-100-boss-spawn": "BossForce - Enforce 100% Boss Spawn",
+  "https://sp-mod.com/mod/3687/expansion-store": "Expansion Store ++",
+  "https://sp-mod.com/mod/3686/loose-brass": "Loose Brass"
  },
  "novos": [
+  {
+   "titulo": "Loose Brass",
+   "link": "https://sp-mod.com/mod/3686/loose-brass",
+   "data": "24/12/2026 02:59 UTC"
+  },
+  {
+   "titulo": "Expansion Store ++",
+   "link": "https://sp-mod.com/mod/3687/expansion-store",
+   "data": "24/12/2026 02:59 UTC"
+  },
+  {
+   "titulo": "BossForce - Enforce 100% Boss Spawn",
+   "link": "https://sp-mod.com/mod/3692/bossforce-enforce-100-boss-spawn",
+   "data": "24/12/2026 02:59 UTC"
+  },
+  {
+   "titulo": "Vital Surgery",
+   "link": "https://sp-mod.com/mod/3693/vital-surgery",
+   "data": "24/12/2026 02:59 UTC"
+  },
+  {
+   "titulo": "Quick Search",
+   "link": "https://sp-mod.com/mod/3694/quick-search",
+   "data": "24/12/2026 02:59 UTC"
+  },
   {
    "titulo": "Seasonal Character",
    "link": "https://sp-mod.com/mod/3674/seasonal-character",
@@ -671,32 +701,7 @@
    "titulo": "Hawks's Delta Ammunition",
    "link": "https://sp-mod.com/mod/3626/hawkss-delta-ammunition",
    "data": "19/12/2026 16:26 UTC"
-  },
-  {
-   "titulo": "Duckium",
-   "link": "https://sp-mod.com/mod/3627/duckium",
-   "data": "19/12/2026 16:26 UTC"
-  },
-  {
-   "titulo": "Hawks's DP-12 Shotgun",
-   "link": "https://sp-mod.com/mod/3628/hawkss-dp-12-shotgun",
-   "data": "19/12/2026 16:26 UTC"
-  },
-  {
-   "titulo": "Expansion Store",
-   "link": "https://sp-mod.com/mod/3629/expansion-store",
-   "data": "19/12/2026 16:26 UTC"
-  },
-  {
-   "titulo": "TarCoin Rewards",
-   "link": "https://sp-mod.com/mod/3630/tarcoin-rewards",
-   "data": "19/12/2026 16:26 UTC"
-  },
-  {
-   "titulo": "Expansion Store API + Studio",
-   "link": "https://sp-mod.com/mod/3631/expansion-store-api-studio",
-   "data": "19/12/2026 16:26 UTC"
   }
  ],
- "ultima_checagem": "23/12/2026 18:34 UTC"
+ "ultima_checagem": "24/12/2026 02:59 UTC"
 }
