@@ -449,9 +449,69 @@
   "https://sp-mod.com/mod/3693/vital-surgery": "Vital Surgery",
   "https://sp-mod.com/mod/3692/bossforce-enforce-100-boss-spawn": "BossForce - Enforce 100% Boss Spawn",
   "https://sp-mod.com/mod/3687/expansion-store": "Expansion Store ++",
-  "https://sp-mod.com/mod/3686/loose-brass": "Loose Brass"
+  "https://sp-mod.com/mod/3686/loose-brass": "Loose Brass",
+  "https://sp-mod.com/mod/3708/auriga-z-7-vesper-s6": "Auriga Z-7 | Vesper & S6",
+  "https://sp-mod.com/mod/3707/thisissparta-breach-doors-with-a-kick-qte": "ThisIsSparta - Breach Doors with a Kick QTE!",
+  "https://sp-mod.com/mod/3706/containerflow": "ContainerFlow",
+  "https://sp-mod.com/mod/3705/league-progression-overhaul": "League Progression Overhaul",
+  "https://sp-mod.com/mod/3704/goobs-extended-raids-and-munchies": "Goob's Extended Raids and Munchies",
+  "https://sp-mod.com/mod/3700/sptapes": "SPTapes",
+  "https://sp-mod.com/mod/3698/goobs-gauntlet-weekly-contests": "Goob's Gauntlet: Weekly Contests",
+  "https://sp-mod.com/mod/3697/r61-fatman-armor": "R61-Fatman Armor",
+  "https://sp-mod.com/mod/3696/lar-grizzly-win-mag-mk5": "LAR Grizzly Win Mag Mk5",
+  "https://sp-mod.com/mod/3695/raid-overlay": "Raid Overlay"
  },
  "novos": [
+  {
+   "titulo": "Raid Overlay",
+   "link": "https://sp-mod.com/mod/3695/raid-overlay",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "LAR Grizzly Win Mag Mk5",
+   "link": "https://sp-mod.com/mod/3696/lar-grizzly-win-mag-mk5",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "R61-Fatman Armor",
+   "link": "https://sp-mod.com/mod/3697/r61-fatman-armor",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "Goob's Gauntlet: Weekly Contests",
+   "link": "https://sp-mod.com/mod/3698/goobs-gauntlet-weekly-contests",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "SPTapes",
+   "link": "https://sp-mod.com/mod/3700/sptapes",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "Goob's Extended Raids and Munchies",
+   "link": "https://sp-mod.com/mod/3704/goobs-extended-raids-and-munchies",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "League Progression Overhaul",
+   "link": "https://sp-mod.com/mod/3705/league-progression-overhaul",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "ContainerFlow",
+   "link": "https://sp-mod.com/mod/3706/containerflow",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "ThisIsSparta - Breach Doors with a Kick QTE!",
+   "link": "https://sp-mod.com/mod/3707/thisissparta-breach-doors-with-a-kick-qte",
+   "data": "24/12/2026 18:12 UTC"
+  },
+  {
+   "titulo": "Auriga Z-7 | Vesper & S6",
+   "link": "https://sp-mod.com/mod/3708/auriga-z-7-vesper-s6",
+   "data": "24/12/2026 18:12 UTC"
+  },
   {
    "titulo": "Loose Brass",
    "link": "https://sp-mod.com/mod/3686/loose-brass",
@@ -651,57 +711,7 @@
    "titulo": "Hideout Shopping List",
    "link": "https://sp-mod.com/mod/3641/hideout-shopping-list",
    "data": "20/12/2026 20:59 UTC"
-  },
-  {
-   "titulo": "【test】Blits‘s ’G52 Flash shield（rainbow six）",
-   "link": "https://sp-mod.com/mod/3635/testblitss-g52-flash-shieldrainbow-six",
-   "data": "20/12/2026 16:42 UTC"
-  },
-  {
-   "titulo": "Mipmap Manager",
-   "link": "https://sp-mod.com/mod/3636/mipmap-manager",
-   "data": "20/12/2026 16:42 UTC"
-  },
-  {
-   "titulo": "Tushonka Kot Beach - Live-style Season & Battle Pass",
-   "link": "https://sp-mod.com/mod/3638/tushonka-kot-beach-live-style-season-battle-pass",
-   "data": "20/12/2026 16:42 UTC"
-  },
-  {
-   "titulo": "Hawks's French Classique arsenal (WWI)",
-   "link": "https://sp-mod.com/mod/3639/hawkss-french-classique-arsenal-wwi",
-   "data": "20/12/2026 16:42 UTC"
-  },
-  {
-   "titulo": "Dynamic Backpacks",
-   "link": "https://sp-mod.com/mod/3640/dynamic-backpacks",
-   "data": "20/12/2026 16:42 UTC"
-  },
-  {
-   "titulo": "Dad Gamer Mode - 4.1.7",
-   "link": "https://sp-mod.com/mod/3633/dad-gamer-mode-417",
-   "data": "20/12/2026 01:38 UTC"
-  },
-  {
-   "titulo": "Vitalis HUD",
-   "link": "https://sp-mod.com/mod/3632/vitalis-hud",
-   "data": "19/12/2026 20:48 UTC"
-  },
-  {
-   "titulo": "Stash Mod Manager",
-   "link": "https://sp-mod.com/mod/3624/stash-mod-manager",
-   "data": "19/12/2026 16:26 UTC"
-  },
-  {
-   "titulo": "QBU-202",
-   "link": "https://sp-mod.com/mod/3625/qbu-202",
-   "data": "19/12/2026 16:26 UTC"
-  },
-  {
-   "titulo": "Hawks's Delta Ammunition",
-   "link": "https://sp-mod.com/mod/3626/hawkss-delta-ammunition",
-   "data": "19/12/2026 16:26 UTC"
   }
  ],
- "ultima_checagem": "24/12/2026 02:59 UTC"
+ "ultima_checagem": "24/12/2026 18:12 UTC"
 }
