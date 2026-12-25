@@ -467,9 +467,57 @@
   "https://sp-mod.com/mod/3713/goobs-gunsmith-guide": "Goob's Gunsmith Guide",
   "https://sp-mod.com/mod/3712/noras-raid-time-extender": "Nora's Raid Time Extender",
   "https://sp-mod.com/mod/3709/timegates-configure-the-timegates-for-story-chapters": "TimeGates - Configure the TimeGates for Story Chapters",
-  "https://sp-mod.com/mod/3708/auriga-weapons-pack": "Auriga Weapons Pack"
+  "https://sp-mod.com/mod/3708/auriga-weapons-pack": "Auriga Weapons Pack",
+  "https://sp-mod.com/mod/3732/hawkss-blackened-ops": "Hawks's Blackened-Ops",
+  "https://sp-mod.com/mod/3728/retextured-gear-and-clothing-multicam-black-and-black": "Retextured Gear and Clothing - Multicam Black and Black",
+  "https://sp-mod.com/mod/3726/efir-singleplayer-progression-overhaul": "EFIR — Singleplayer Progression Overhaul",
+  "https://sp-mod.com/mod/3725/another-battle-pass-resonance": "Another Battle Pass: Resonance",
+  "https://sp-mod.com/mod/3724/k-3ps-cs-nvgs-for-vanilla": "K-3PS-C's NVGs for Vanilla",
+  "https://sp-mod.com/mod/3722/kai-item-modifier": "Kai Item Modifier",
+  "https://sp-mod.com/mod/3721/dual-face-cover": "Dual Face Cover",
+  "https://sp-mod.com/mod/3720/searchflow-lightning-search-instant-raid-search": "SearchFlow – Lightning Search（闪电搜索） – Instant Raid Search"
  },
  "novos": [
+  {
+   "titulo": "SearchFlow – Lightning Search（闪电搜索） – Instant Raid Search",
+   "link": "https://sp-mod.com/mod/3720/searchflow-lightning-search-instant-raid-search",
+   "data": "25/12/2026 18:14 UTC"
+  },
+  {
+   "titulo": "Dual Face Cover",
+   "link": "https://sp-mod.com/mod/3721/dual-face-cover",
+   "data": "25/12/2026 18:14 UTC"
+  },
+  {
+   "titulo": "Kai Item Modifier",
+   "link": "https://sp-mod.com/mod/3722/kai-item-modifier",
+   "data": "25/12/2026 18:14 UTC"
+  },
+  {
+   "titulo": "K-3PS-C's NVGs for Vanilla",
+   "link": "https://sp-mod.com/mod/3724/k-3ps-cs-nvgs-for-vanilla",
+   "data": "25/12/2026 18:14 UTC"
+  },
+  {
+   "titulo": "Another Battle Pass: Resonance",
+   "link": "https://sp-mod.com/mod/3725/another-battle-pass-resonance",
+   "data": "25/12/2026 18:14 UTC"
+  },
+  {
+   "titulo": "EFIR — Singleplayer Progression Overhaul",
+   "link": "https://sp-mod.com/mod/3726/efir-singleplayer-progression-overhaul",
+   "data": "25/12/2026 18:14 UTC"
+  },
+  {
+   "titulo": "Retextured Gear and Clothing - Multicam Black and Black",
+   "link": "https://sp-mod.com/mod/3728/retextured-gear-and-clothing-multicam-black-and-black",
+   "data": "25/12/2026 18:14 UTC"
+  },
+  {
+   "titulo": "Hawks's Blackened-Ops",
+   "link": "https://sp-mod.com/mod/3732/hawkss-blackened-ops",
+   "data": "25/12/2026 18:14 UTC"
+  },
   {
    "titulo": "Auriga Weapons Pack",
    "link": "https://sp-mod.com/mod/3708/auriga-weapons-pack",
@@ -679,47 +727,7 @@
    "titulo": "Remove Menu Ambience",
    "link": "https://sp-mod.com/mod/3656/remove-menu-ambience",
    "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "UI Cleanup",
-   "link": "https://sp-mod.com/mod/3657/ui-cleanup",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "SPT IL2CPP Doctor",
-   "link": "https://sp-mod.com/mod/3658/spt-il2cpp-doctor",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "SPT AUTH",
-   "link": "https://sp-mod.com/mod/3659/spt-auth",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "TacticalPins",
-   "link": "https://sp-mod.com/mod/3660/tacticalpins",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "SPT AUTH Launcher",
-   "link": "https://sp-mod.com/mod/3661/spt-auth-launcher",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "SPT Launcher Nikita edition",
-   "link": "https://sp-mod.com/mod/3663/spt-launcher-nikita-edition",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "XPRates",
-   "link": "https://sp-mod.com/mod/3664/xprates",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "Dynamic Destruction",
-   "link": "https://sp-mod.com/mod/3651/dynamic-destruction",
-   "data": "22/12/2026 03:39 UTC"
   }
  ],
- "ultima_checagem": "25/12/2026 02:52 UTC"
+ "ultima_checagem": "25/12/2026 18:14 UTC"
 }
