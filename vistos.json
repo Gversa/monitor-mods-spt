@@ -459,9 +459,57 @@
   "https://sp-mod.com/mod/3698/goobs-gauntlet-weekly-contests": "Goob's Gauntlet: Weekly Contests",
   "https://sp-mod.com/mod/3697/r61-fatman-armor": "R61-Fatman Armor",
   "https://sp-mod.com/mod/3696/lar-grizzly-win-mag-mk5": "LAR Grizzly Win Mag Mk5",
-  "https://sp-mod.com/mod/3695/raid-overlay": "Raid Overlay"
+  "https://sp-mod.com/mod/3695/raid-overlay": "Raid Overlay",
+  "https://sp-mod.com/mod/3719/tarcoin-dailies": "Tarcoin Dailies",
+  "https://sp-mod.com/mod/3716/goobs-post-raid-refill": "Goob's Post-Raid Refill",
+  "https://sp-mod.com/mod/3715/no-battlepass-docs-daily-limit": "No battlepass docs daily limit",
+  "https://sp-mod.com/mod/3714/third-person-overhaul-with-locomotion": "Third Person Overhaul with Locomotion",
+  "https://sp-mod.com/mod/3713/goobs-gunsmith-guide": "Goob's Gunsmith Guide",
+  "https://sp-mod.com/mod/3712/noras-raid-time-extender": "Nora's Raid Time Extender",
+  "https://sp-mod.com/mod/3709/timegates-configure-the-timegates-for-story-chapters": "TimeGates - Configure the TimeGates for Story Chapters",
+  "https://sp-mod.com/mod/3708/auriga-weapons-pack": "Auriga Weapons Pack"
  },
  "novos": [
+  {
+   "titulo": "Auriga Weapons Pack",
+   "link": "https://sp-mod.com/mod/3708/auriga-weapons-pack",
+   "data": "25/12/2026 02:52 UTC"
+  },
+  {
+   "titulo": "TimeGates - Configure the TimeGates for Story Chapters",
+   "link": "https://sp-mod.com/mod/3709/timegates-configure-the-timegates-for-story-chapters",
+   "data": "25/12/2026 02:52 UTC"
+  },
+  {
+   "titulo": "Nora's Raid Time Extender",
+   "link": "https://sp-mod.com/mod/3712/noras-raid-time-extender",
+   "data": "25/12/2026 02:52 UTC"
+  },
+  {
+   "titulo": "Goob's Gunsmith Guide",
+   "link": "https://sp-mod.com/mod/3713/goobs-gunsmith-guide",
+   "data": "25/12/2026 02:52 UTC"
+  },
+  {
+   "titulo": "Third Person Overhaul with Locomotion",
+   "link": "https://sp-mod.com/mod/3714/third-person-overhaul-with-locomotion",
+   "data": "25/12/2026 02:52 UTC"
+  },
+  {
+   "titulo": "No battlepass docs daily limit",
+   "link": "https://sp-mod.com/mod/3715/no-battlepass-docs-daily-limit",
+   "data": "25/12/2026 02:52 UTC"
+  },
+  {
+   "titulo": "Goob's Post-Raid Refill",
+   "link": "https://sp-mod.com/mod/3716/goobs-post-raid-refill",
+   "data": "25/12/2026 02:52 UTC"
+  },
+  {
+   "titulo": "Tarcoin Dailies",
+   "link": "https://sp-mod.com/mod/3719/tarcoin-dailies",
+   "data": "25/12/2026 02:52 UTC"
+  },
   {
    "titulo": "Raid Overlay",
    "link": "https://sp-mod.com/mod/3695/raid-overlay",
@@ -671,47 +719,7 @@
    "titulo": "Dynamic Destruction",
    "link": "https://sp-mod.com/mod/3651/dynamic-destruction",
    "data": "22/12/2026 03:39 UTC"
-  },
-  {
-   "titulo": "LifeForceSense - Detect nearby bots",
-   "link": "https://sp-mod.com/mod/3642/lifeforcesense-detect-nearby-bots",
-   "data": "21/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "Retextured Scopes - Black",
-   "link": "https://sp-mod.com/mod/3643/retextured-scopes-black",
-   "data": "21/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "Hawks's (Leon Kennedy's) Rsh-12 'Requiem'",
-   "link": "https://sp-mod.com/mod/3644/hawkss-leon-kennedys-rsh-12-requiem",
-   "data": "21/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "Schrödinger's Raid",
-   "link": "https://sp-mod.com/mod/3645/schrodingers-raid",
-   "data": "21/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "Kai Sound Transfer",
-   "link": "https://sp-mod.com/mod/3646/kai-sound-transfer",
-   "data": "21/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "Clear Trader Mail",
-   "link": "https://sp-mod.com/mod/3647/clear-trader-mail",
-   "data": "21/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "Hawks's Modification Nourishment",
-   "link": "https://sp-mod.com/mod/3648/hawkss-modification-nourishment",
-   "data": "21/12/2026 20:42 UTC"
-  },
-  {
-   "titulo": "Hideout Shopping List",
-   "link": "https://sp-mod.com/mod/3641/hideout-shopping-list",
-   "data": "20/12/2026 20:59 UTC"
   }
  ],
- "ultima_checagem": "24/12/2026 18:12 UTC"
+ "ultima_checagem": "25/12/2026 02:52 UTC"
 }
