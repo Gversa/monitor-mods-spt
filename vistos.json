@@ -485,9 +485,81 @@
   "https://sp-mod.com/mod/3737/goobs-town-crier": "Goob's Town Crier",
   "https://sp-mod.com/mod/3736/betterdogtags": "BetterDogtags",
   "https://sp-mod.com/mod/3734/medlab": "Medlab",
-  "https://sp-mod.com/mod/3733/hydra-spt-trainer": "Hydra │ SPT Trainer"
+  "https://sp-mod.com/mod/3733/hydra-spt-trainer": "Hydra │ SPT Trainer",
+  "https://sp-mod.com/mod/3760/multiselect": "Multiselect",
+  "https://sp-mod.com/mod/3759/point-aiming": "Point Aiming",
+  "https://sp-mod.com/mod/3758/arcane-sync": "Arcane Sync",
+  "https://sp-mod.com/mod/3755/configurationmanagerf12": "自动汉化ConfigurationManager/F12界面",
+  "https://sp-mod.com/mod/3754/realistic-bots": "Realistic Bots",
+  "https://sp-mod.com/mod/3753/grenade-glow": "Grenade Glow",
+  "https://sp-mod.com/mod/3751/spt-mark": "SPT Mark",
+  "https://sp-mod.com/mod/3749/umamusume-skin-pack": "Umamusume skin Pack",
+  "https://sp-mod.com/mod/3748/masterkey-underbarrel-shotgun": "Masterkey Underbarrel Shotgun",
+  "https://sp-mod.com/mod/3747/hit-indicators": "Hit Indicators",
+  "https://sp-mod.com/mod/3746/keycardpouch": "KeycardPouch",
+  "https://sp-mod.com/mod/3745/hbao-off": "HBAO OFF"
  },
  "novos": [
+  {
+   "titulo": "HBAO OFF",
+   "link": "https://sp-mod.com/mod/3745/hbao-off",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "KeycardPouch",
+   "link": "https://sp-mod.com/mod/3746/keycardpouch",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "Hit Indicators",
+   "link": "https://sp-mod.com/mod/3747/hit-indicators",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "Masterkey Underbarrel Shotgun",
+   "link": "https://sp-mod.com/mod/3748/masterkey-underbarrel-shotgun",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "Umamusume skin Pack",
+   "link": "https://sp-mod.com/mod/3749/umamusume-skin-pack",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "SPT Mark",
+   "link": "https://sp-mod.com/mod/3751/spt-mark",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "Grenade Glow",
+   "link": "https://sp-mod.com/mod/3753/grenade-glow",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "Realistic Bots",
+   "link": "https://sp-mod.com/mod/3754/realistic-bots",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "自动汉化ConfigurationManager/F12界面",
+   "link": "https://sp-mod.com/mod/3755/configurationmanagerf12",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "Arcane Sync",
+   "link": "https://sp-mod.com/mod/3758/arcane-sync",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "Point Aiming",
+   "link": "https://sp-mod.com/mod/3759/point-aiming",
+   "data": "26/12/2026 17:14 UTC"
+  },
+  {
+   "titulo": "Multiselect",
+   "link": "https://sp-mod.com/mod/3760/multiselect",
+   "data": "26/12/2026 17:14 UTC"
+  },
   {
    "titulo": "Hydra │ SPT Trainer",
    "link": "https://sp-mod.com/mod/3733/hydra-spt-trainer",
@@ -677,67 +749,7 @@
    "titulo": "Expansion Store ++",
    "link": "https://sp-mod.com/mod/3687/expansion-store",
    "data": "24/12/2026 02:59 UTC"
-  },
-  {
-   "titulo": "BossForce - Enforce 100% Boss Spawn",
-   "link": "https://sp-mod.com/mod/3692/bossforce-enforce-100-boss-spawn",
-   "data": "24/12/2026 02:59 UTC"
-  },
-  {
-   "titulo": "Vital Surgery",
-   "link": "https://sp-mod.com/mod/3693/vital-surgery",
-   "data": "24/12/2026 02:59 UTC"
-  },
-  {
-   "titulo": "Quick Search",
-   "link": "https://sp-mod.com/mod/3694/quick-search",
-   "data": "24/12/2026 02:59 UTC"
-  },
-  {
-   "titulo": "Seasonal Character",
-   "link": "https://sp-mod.com/mod/3674/seasonal-character",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "SimpleExtendedRaidTime",
-   "link": "https://sp-mod.com/mod/3675/simpleextendedraidtime",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "No Pmc Truce",
-   "link": "https://sp-mod.com/mod/3676/no-pmc-truce",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "SPT AUTH Launcher for Linux",
-   "link": "https://sp-mod.com/mod/3677/spt-auth-launcher-for-linux",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "God Mode Plus",
-   "link": "https://sp-mod.com/mod/3678/god-mode-plus",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "Icebreaker Access",
-   "link": "https://sp-mod.com/mod/3680/icebreaker-access",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "Max Durability Repair",
-   "link": "https://sp-mod.com/mod/3681/max-durability-repair",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "Smart Sort",
-   "link": "https://sp-mod.com/mod/3682/smart-sort",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "League Unlocker",
-   "link": "https://sp-mod.com/mod/3683/league-unlocker",
-   "data": "23/12/2026 18:34 UTC"
   }
  ],
- "ultima_checagem": "26/12/2026 02:43 UTC"
+ "ultima_checagem": "26/12/2026 17:14 UTC"
 }
