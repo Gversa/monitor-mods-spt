@@ -497,9 +497,21 @@
   "https://sp-mod.com/mod/3748/masterkey-underbarrel-shotgun": "Masterkey Underbarrel Shotgun",
   "https://sp-mod.com/mod/3747/hit-indicators": "Hit Indicators",
   "https://sp-mod.com/mod/3746/keycardpouch": "KeycardPouch",
-  "https://sp-mod.com/mod/3745/hbao-off": "HBAO OFF"
+  "https://sp-mod.com/mod/3745/hbao-off": "HBAO OFF",
+  "https://sp-mod.com/mod/3762/old-quest-reward": "Old Quest Reward",
+  "https://sp-mod.com/mod/3761/sledge-pause": "Sledge Pause"
  },
  "novos": [
+  {
+   "titulo": "Sledge Pause",
+   "link": "https://sp-mod.com/mod/3761/sledge-pause",
+   "data": "26/12/2026 21:18 UTC"
+  },
+  {
+   "titulo": "Old Quest Reward",
+   "link": "https://sp-mod.com/mod/3762/old-quest-reward",
+   "data": "26/12/2026 21:18 UTC"
+  },
   {
    "titulo": "HBAO OFF",
    "link": "https://sp-mod.com/mod/3745/hbao-off",
@@ -739,17 +751,7 @@
    "titulo": "Auriga Z-7 | Vesper & S6",
    "link": "https://sp-mod.com/mod/3708/auriga-z-7-vesper-s6",
    "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "Loose Brass",
-   "link": "https://sp-mod.com/mod/3686/loose-brass",
-   "data": "24/12/2026 02:59 UTC"
-  },
-  {
-   "titulo": "Expansion Store ++",
-   "link": "https://sp-mod.com/mod/3687/expansion-store",
-   "data": "24/12/2026 02:59 UTC"
   }
  ],
- "ultima_checagem": "26/12/2026 17:14 UTC"
+ "ultima_checagem": "26/12/2026 21:18 UTC"
 }
