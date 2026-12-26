@@ -475,9 +475,69 @@
   "https://sp-mod.com/mod/3724/k-3ps-cs-nvgs-for-vanilla": "K-3PS-C's NVGs for Vanilla",
   "https://sp-mod.com/mod/3722/kai-item-modifier": "Kai Item Modifier",
   "https://sp-mod.com/mod/3721/dual-face-cover": "Dual Face Cover",
-  "https://sp-mod.com/mod/3720/searchflow-lightning-search-instant-raid-search": "SearchFlow – Lightning Search（闪电搜索） – Instant Raid Search"
+  "https://sp-mod.com/mod/3720/searchflow-lightning-search-instant-raid-search": "SearchFlow – Lightning Search（闪电搜索） – Instant Raid Search",
+  "https://sp-mod.com/mod/3744/sadbarney-camaraseguidora": "SadBarney-CamaraSeguidora",
+  "https://sp-mod.com/mod/3743/configurable-restrictions": "Configurable Restrictions",
+  "https://sp-mod.com/mod/3742/fox-sound-mod": "Fox Sound Mod",
+  "https://sp-mod.com/mod/3741/plutus-loot-multiplier": "Plutus │ Loot Multiplier",
+  "https://sp-mod.com/mod/3740/ultrawide-main-menu-ui": "Ultrawide Main Menu UI",
+  "https://sp-mod.com/mod/3739/t-music-controller": "T∗∗∗∗∗ Music Controller",
+  "https://sp-mod.com/mod/3737/goobs-town-crier": "Goob's Town Crier",
+  "https://sp-mod.com/mod/3736/betterdogtags": "BetterDogtags",
+  "https://sp-mod.com/mod/3734/medlab": "Medlab",
+  "https://sp-mod.com/mod/3733/hydra-spt-trainer": "Hydra │ SPT Trainer"
  },
  "novos": [
+  {
+   "titulo": "Hydra │ SPT Trainer",
+   "link": "https://sp-mod.com/mod/3733/hydra-spt-trainer",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "Medlab",
+   "link": "https://sp-mod.com/mod/3734/medlab",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "BetterDogtags",
+   "link": "https://sp-mod.com/mod/3736/betterdogtags",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "Goob's Town Crier",
+   "link": "https://sp-mod.com/mod/3737/goobs-town-crier",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "T∗∗∗∗∗ Music Controller",
+   "link": "https://sp-mod.com/mod/3739/t-music-controller",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "Ultrawide Main Menu UI",
+   "link": "https://sp-mod.com/mod/3740/ultrawide-main-menu-ui",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "Plutus │ Loot Multiplier",
+   "link": "https://sp-mod.com/mod/3741/plutus-loot-multiplier",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "Fox Sound Mod",
+   "link": "https://sp-mod.com/mod/3742/fox-sound-mod",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "Configurable Restrictions",
+   "link": "https://sp-mod.com/mod/3743/configurable-restrictions",
+   "data": "26/12/2026 02:43 UTC"
+  },
+  {
+   "titulo": "SadBarney-CamaraSeguidora",
+   "link": "https://sp-mod.com/mod/3744/sadbarney-camaraseguidora",
+   "data": "26/12/2026 02:43 UTC"
+  },
   {
    "titulo": "SearchFlow – Lightning Search（闪电搜索） – Instant Raid Search",
    "link": "https://sp-mod.com/mod/3720/searchflow-lightning-search-instant-raid-search",
@@ -677,57 +737,7 @@
    "titulo": "League Unlocker",
    "link": "https://sp-mod.com/mod/3683/league-unlocker",
    "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "Tidy Stash",
-   "link": "https://sp-mod.com/mod/3685/tidy-stash",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "Native Frame Generation",
-   "link": "https://sp-mod.com/mod/3688/native-frame-generation",
-   "data": "23/12/2026 18:34 UTC"
-  },
-  {
-   "titulo": "Bosses Have TarCoins",
-   "link": "https://sp-mod.com/mod/3666/bosses-have-tarcoins",
-   "data": "23/12/2026 03:01 UTC"
-  },
-  {
-   "titulo": "Better Loot Tables",
-   "link": "https://sp-mod.com/mod/3667/better-loot-tables",
-   "data": "23/12/2026 03:01 UTC"
-  },
-  {
-   "titulo": "Seasons Restored",
-   "link": "https://sp-mod.com/mod/3669/seasons-restored",
-   "data": "23/12/2026 03:01 UTC"
-  },
-  {
-   "titulo": "SPT AUTH for Linux",
-   "link": "https://sp-mod.com/mod/3670/spt-auth-for-linux",
-   "data": "23/12/2026 03:01 UTC"
-  },
-  {
-   "titulo": "Sage's Tutorial Tweaks",
-   "link": "https://sp-mod.com/mod/3672/sages-tutorial-tweaks",
-   "data": "23/12/2026 03:01 UTC"
-  },
-  {
-   "titulo": "Menu Bypass",
-   "link": "https://sp-mod.com/mod/3634/menu-bypass",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "Classic Maps",
-   "link": "https://sp-mod.com/mod/3649/classic-maps",
-   "data": "22/12/2026 18:39 UTC"
-  },
-  {
-   "titulo": "Remove Menu Ambience",
-   "link": "https://sp-mod.com/mod/3656/remove-menu-ambience",
-   "data": "22/12/2026 18:39 UTC"
   }
  ],
- "ultima_checagem": "25/12/2026 18:14 UTC"
+ "ultima_checagem": "26/12/2026 02:43 UTC"
 }
