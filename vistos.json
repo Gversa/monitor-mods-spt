@@ -507,9 +507,81 @@
   "https://sp-mod.com/mod/3767/nyx-raid-companion": "Nyx Raid Companion",
   "https://sp-mod.com/mod/3765/scope-editor": "Scope Editor",
   "https://sp-mod.com/mod/3764/is-that-a-door": "Is That a Door?",
-  "https://sp-mod.com/mod/3763/open-wide": "Open Wide"
+  "https://sp-mod.com/mod/3763/open-wide": "Open Wide",
+  "https://sp-mod.com/mod/3797/czech-guns": "Czech Guns",
+  "https://sp-mod.com/mod/3796/dasuantou-quest-text-fix": "dasuantou - Quest Text Fix",
+  "https://sp-mod.com/mod/3795/foresight": "FORESIGHT",
+  "https://sp-mod.com/mod/3794/volcanos-quest-preview": "Volcano's Quest Preview",
+  "https://sp-mod.com/mod/3793/resonance-hud": "Resonance HUD",
+  "https://sp-mod.com/mod/3792/regretpill": "RegretPill  后悔药",
+  "https://sp-mod.com/mod/3791/dasuantou-fast-insurance": "dasuantou - Fast Insurance",
+  "https://sp-mod.com/mod/3790/custom-items-framework": "Custom Items Framework",
+  "https://sp-mod.com/mod/3789/kai-master-key": "Kai Master Key",
+  "https://sp-mod.com/mod/3788/rain-on-screen": "Rain on Screen",
+  "https://sp-mod.com/mod/3787/raid-replay": "Raid Replay",
+  "https://sp-mod.com/mod/3786/quick-sell": "Quick Sell (一键出售)"
  },
  "novos": [
+  {
+   "titulo": "Quick Sell (一键出售)",
+   "link": "https://sp-mod.com/mod/3786/quick-sell",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "Raid Replay",
+   "link": "https://sp-mod.com/mod/3787/raid-replay",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "Rain on Screen",
+   "link": "https://sp-mod.com/mod/3788/rain-on-screen",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "Kai Master Key",
+   "link": "https://sp-mod.com/mod/3789/kai-master-key",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "Custom Items Framework",
+   "link": "https://sp-mod.com/mod/3790/custom-items-framework",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "dasuantou - Fast Insurance",
+   "link": "https://sp-mod.com/mod/3791/dasuantou-fast-insurance",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "RegretPill  后悔药",
+   "link": "https://sp-mod.com/mod/3792/regretpill",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "Resonance HUD",
+   "link": "https://sp-mod.com/mod/3793/resonance-hud",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "Volcano's Quest Preview",
+   "link": "https://sp-mod.com/mod/3794/volcanos-quest-preview",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "FORESIGHT",
+   "link": "https://sp-mod.com/mod/3795/foresight",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "dasuantou - Quest Text Fix",
+   "link": "https://sp-mod.com/mod/3796/dasuantou-quest-text-fix",
+   "data": "27/12/2026 17:43 UTC"
+  },
+  {
+   "titulo": "Czech Guns",
+   "link": "https://sp-mod.com/mod/3797/czech-guns",
+   "data": "27/12/2026 17:43 UTC"
+  },
   {
    "titulo": "Open Wide",
    "link": "https://sp-mod.com/mod/3763/open-wide",
@@ -699,67 +771,7 @@
    "titulo": "EFIR — Singleplayer Progression Overhaul",
    "link": "https://sp-mod.com/mod/3726/efir-singleplayer-progression-overhaul",
    "data": "25/12/2026 18:14 UTC"
-  },
-  {
-   "titulo": "Retextured Gear and Clothing - Multicam Black and Black",
-   "link": "https://sp-mod.com/mod/3728/retextured-gear-and-clothing-multicam-black-and-black",
-   "data": "25/12/2026 18:14 UTC"
-  },
-  {
-   "titulo": "Hawks's Blackened-Ops",
-   "link": "https://sp-mod.com/mod/3732/hawkss-blackened-ops",
-   "data": "25/12/2026 18:14 UTC"
-  },
-  {
-   "titulo": "Auriga Weapons Pack",
-   "link": "https://sp-mod.com/mod/3708/auriga-weapons-pack",
-   "data": "25/12/2026 02:52 UTC"
-  },
-  {
-   "titulo": "TimeGates - Configure the TimeGates for Story Chapters",
-   "link": "https://sp-mod.com/mod/3709/timegates-configure-the-timegates-for-story-chapters",
-   "data": "25/12/2026 02:52 UTC"
-  },
-  {
-   "titulo": "Nora's Raid Time Extender",
-   "link": "https://sp-mod.com/mod/3712/noras-raid-time-extender",
-   "data": "25/12/2026 02:52 UTC"
-  },
-  {
-   "titulo": "Goob's Gunsmith Guide",
-   "link": "https://sp-mod.com/mod/3713/goobs-gunsmith-guide",
-   "data": "25/12/2026 02:52 UTC"
-  },
-  {
-   "titulo": "Third Person Overhaul with Locomotion",
-   "link": "https://sp-mod.com/mod/3714/third-person-overhaul-with-locomotion",
-   "data": "25/12/2026 02:52 UTC"
-  },
-  {
-   "titulo": "No battlepass docs daily limit",
-   "link": "https://sp-mod.com/mod/3715/no-battlepass-docs-daily-limit",
-   "data": "25/12/2026 02:52 UTC"
-  },
-  {
-   "titulo": "Goob's Post-Raid Refill",
-   "link": "https://sp-mod.com/mod/3716/goobs-post-raid-refill",
-   "data": "25/12/2026 02:52 UTC"
-  },
-  {
-   "titulo": "Tarcoin Dailies",
-   "link": "https://sp-mod.com/mod/3719/tarcoin-dailies",
-   "data": "25/12/2026 02:52 UTC"
-  },
-  {
-   "titulo": "Raid Overlay",
-   "link": "https://sp-mod.com/mod/3695/raid-overlay",
-   "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "LAR Grizzly Win Mag Mk5",
-   "link": "https://sp-mod.com/mod/3696/lar-grizzly-win-mag-mk5",
-   "data": "24/12/2026 18:12 UTC"
   }
  ],
- "ultima_checagem": "27/12/2026 02:11 UTC"
+ "ultima_checagem": "27/12/2026 17:43 UTC"
 }
