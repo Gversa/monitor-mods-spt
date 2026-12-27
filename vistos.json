@@ -499,9 +499,57 @@
   "https://sp-mod.com/mod/3746/keycardpouch": "KeycardPouch",
   "https://sp-mod.com/mod/3745/hbao-off": "HBAO OFF",
   "https://sp-mod.com/mod/3762/old-quest-reward": "Old Quest Reward",
-  "https://sp-mod.com/mod/3761/sledge-pause": "Sledge Pause"
+  "https://sp-mod.com/mod/3761/sledge-pause": "Sledge Pause",
+  "https://sp-mod.com/mod/3773/vital-stim": "Vital Stim",
+  "https://sp-mod.com/mod/3770/icebreaker-direct": "Icebreaker Direct",
+  "https://sp-mod.com/mod/3769/tp-9m-field-terminal-pda": "TP-9M Field Terminal (PDA)",
+  "https://sp-mod.com/mod/3768/scav-twin": "Scav Twin",
+  "https://sp-mod.com/mod/3767/nyx-raid-companion": "Nyx Raid Companion",
+  "https://sp-mod.com/mod/3765/scope-editor": "Scope Editor",
+  "https://sp-mod.com/mod/3764/is-that-a-door": "Is That a Door?",
+  "https://sp-mod.com/mod/3763/open-wide": "Open Wide"
  },
  "novos": [
+  {
+   "titulo": "Open Wide",
+   "link": "https://sp-mod.com/mod/3763/open-wide",
+   "data": "27/12/2026 02:11 UTC"
+  },
+  {
+   "titulo": "Is That a Door?",
+   "link": "https://sp-mod.com/mod/3764/is-that-a-door",
+   "data": "27/12/2026 02:11 UTC"
+  },
+  {
+   "titulo": "Scope Editor",
+   "link": "https://sp-mod.com/mod/3765/scope-editor",
+   "data": "27/12/2026 02:11 UTC"
+  },
+  {
+   "titulo": "Nyx Raid Companion",
+   "link": "https://sp-mod.com/mod/3767/nyx-raid-companion",
+   "data": "27/12/2026 02:11 UTC"
+  },
+  {
+   "titulo": "Scav Twin",
+   "link": "https://sp-mod.com/mod/3768/scav-twin",
+   "data": "27/12/2026 02:11 UTC"
+  },
+  {
+   "titulo": "TP-9M Field Terminal (PDA)",
+   "link": "https://sp-mod.com/mod/3769/tp-9m-field-terminal-pda",
+   "data": "27/12/2026 02:11 UTC"
+  },
+  {
+   "titulo": "Icebreaker Direct",
+   "link": "https://sp-mod.com/mod/3770/icebreaker-direct",
+   "data": "27/12/2026 02:11 UTC"
+  },
+  {
+   "titulo": "Vital Stim",
+   "link": "https://sp-mod.com/mod/3773/vital-stim",
+   "data": "27/12/2026 02:11 UTC"
+  },
   {
    "titulo": "Sledge Pause",
    "link": "https://sp-mod.com/mod/3761/sledge-pause",
@@ -711,47 +759,7 @@
    "titulo": "LAR Grizzly Win Mag Mk5",
    "link": "https://sp-mod.com/mod/3696/lar-grizzly-win-mag-mk5",
    "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "R61-Fatman Armor",
-   "link": "https://sp-mod.com/mod/3697/r61-fatman-armor",
-   "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "Goob's Gauntlet: Weekly Contests",
-   "link": "https://sp-mod.com/mod/3698/goobs-gauntlet-weekly-contests",
-   "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "SPTapes",
-   "link": "https://sp-mod.com/mod/3700/sptapes",
-   "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "Goob's Extended Raids and Munchies",
-   "link": "https://sp-mod.com/mod/3704/goobs-extended-raids-and-munchies",
-   "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "League Progression Overhaul",
-   "link": "https://sp-mod.com/mod/3705/league-progression-overhaul",
-   "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "ContainerFlow",
-   "link": "https://sp-mod.com/mod/3706/containerflow",
-   "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "ThisIsSparta - Breach Doors with a Kick QTE!",
-   "link": "https://sp-mod.com/mod/3707/thisissparta-breach-doors-with-a-kick-qte",
-   "data": "24/12/2026 18:12 UTC"
-  },
-  {
-   "titulo": "Auriga Z-7 | Vesper & S6",
-   "link": "https://sp-mod.com/mod/3708/auriga-z-7-vesper-s6",
-   "data": "24/12/2026 18:12 UTC"
   }
  ],
- "ultima_checagem": "26/12/2026 21:18 UTC"
+ "ultima_checagem": "27/12/2026 02:11 UTC"
 }
