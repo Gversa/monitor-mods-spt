@@ -524,9 +524,81 @@
   "https://sp-mod.com/mod/3800/questnavhud": "QuestNavHud",
   "https://sp-mod.com/mod/3804/sicc-medical-case": "SICC Medical Case",
   "https://sp-mod.com/mod/3803/spt-id-lens": "SPT ID Lens",
-  "https://sp-mod.com/mod/3802/simple-item-rarity": "Simple item rarity"
+  "https://sp-mod.com/mod/3802/simple-item-rarity": "Simple item rarity",
+  "https://sp-mod.com/mod/3825/hawkss-battle-pass-the-high-table": "Hawks's Battle Pass : The High Table",
+  "https://sp-mod.com/mod/3824/better-performance": "Better Performance",
+  "https://sp-mod.com/mod/3823/snackpack": "SnackPack",
+  "https://sp-mod.com/mod/3822/tarkompanion": "tarkompanion",
+  "https://sp-mod.com/mod/3821/inventory-auto-sorter": "Inventory Auto Sorter",
+  "https://sp-mod.com/mod/3818/cinemassacre": "CineMassacre",
+  "https://sp-mod.com/mod/3817/ikml-i-know-my-limits": "IKML - I Know My Limits",
+  "https://sp-mod.com/mod/3816/ikmw-i-know-my-worth": "IKMW - I Know My Worth",
+  "https://sp-mod.com/mod/3814/raidmute": "Raidmute",
+  "https://sp-mod.com/mod/3813/enemymarkers-re": "EnemyMarkers_RE",
+  "https://sp-mod.com/mod/3812/kai-giant-slayer": "Kai Giant Slayer",
+  "https://sp-mod.com/mod/3811/foxy-jumpscare": "Foxy Jumpscare"
  },
  "novos": [
+  {
+   "titulo": "Foxy Jumpscare",
+   "link": "https://sp-mod.com/mod/3811/foxy-jumpscare",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "Kai Giant Slayer",
+   "link": "https://sp-mod.com/mod/3812/kai-giant-slayer",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "EnemyMarkers_RE",
+   "link": "https://sp-mod.com/mod/3813/enemymarkers-re",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "Raidmute",
+   "link": "https://sp-mod.com/mod/3814/raidmute",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "IKMW - I Know My Worth",
+   "link": "https://sp-mod.com/mod/3816/ikmw-i-know-my-worth",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "IKML - I Know My Limits",
+   "link": "https://sp-mod.com/mod/3817/ikml-i-know-my-limits",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "CineMassacre",
+   "link": "https://sp-mod.com/mod/3818/cinemassacre",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "Inventory Auto Sorter",
+   "link": "https://sp-mod.com/mod/3821/inventory-auto-sorter",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "tarkompanion",
+   "link": "https://sp-mod.com/mod/3822/tarkompanion",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "SnackPack",
+   "link": "https://sp-mod.com/mod/3823/snackpack",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "Better Performance",
+   "link": "https://sp-mod.com/mod/3824/better-performance",
+   "data": "28/12/2026 21:54 UTC"
+  },
+  {
+   "titulo": "Hawks's Battle Pass : The High Table",
+   "link": "https://sp-mod.com/mod/3825/hawkss-battle-pass-the-high-table",
+   "data": "28/12/2026 21:54 UTC"
+  },
   {
    "titulo": "Simple item rarity",
    "link": "https://sp-mod.com/mod/3802/simple-item-rarity",
@@ -716,67 +788,7 @@
    "titulo": "Point Aiming",
    "link": "https://sp-mod.com/mod/3759/point-aiming",
    "data": "26/12/2026 17:14 UTC"
-  },
-  {
-   "titulo": "Multiselect",
-   "link": "https://sp-mod.com/mod/3760/multiselect",
-   "data": "26/12/2026 17:14 UTC"
-  },
-  {
-   "titulo": "Hydra │ SPT Trainer",
-   "link": "https://sp-mod.com/mod/3733/hydra-spt-trainer",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "Medlab",
-   "link": "https://sp-mod.com/mod/3734/medlab",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "BetterDogtags",
-   "link": "https://sp-mod.com/mod/3736/betterdogtags",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "Goob's Town Crier",
-   "link": "https://sp-mod.com/mod/3737/goobs-town-crier",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "T∗∗∗∗∗ Music Controller",
-   "link": "https://sp-mod.com/mod/3739/t-music-controller",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "Ultrawide Main Menu UI",
-   "link": "https://sp-mod.com/mod/3740/ultrawide-main-menu-ui",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "Plutus │ Loot Multiplier",
-   "link": "https://sp-mod.com/mod/3741/plutus-loot-multiplier",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "Fox Sound Mod",
-   "link": "https://sp-mod.com/mod/3742/fox-sound-mod",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "Configurable Restrictions",
-   "link": "https://sp-mod.com/mod/3743/configurable-restrictions",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "SadBarney-CamaraSeguidora",
-   "link": "https://sp-mod.com/mod/3744/sadbarney-camaraseguidora",
-   "data": "26/12/2026 02:43 UTC"
-  },
-  {
-   "titulo": "SearchFlow – Lightning Search（闪电搜索） – Instant Raid Search",
-   "link": "https://sp-mod.com/mod/3720/searchflow-lightning-search-instant-raid-search",
-   "data": "25/12/2026 18:14 UTC"
   }
  ],
- "ultima_checagem": "28/12/2026 02:37 UTC"
+ "ultima_checagem": "28/12/2026 21:54 UTC"
 }
