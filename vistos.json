@@ -521,9 +521,27 @@
   "https://sp-mod.com/mod/3787/raid-replay": "Raid Replay",
   "https://sp-mod.com/mod/3786/quick-sell": "Quick Sell (一键出售)",
   "https://sp-mod.com/mod/3801/mp5-enhanced": "MP5 Enhanced",
-  "https://sp-mod.com/mod/3800/questnavhud": "QuestNavHud"
+  "https://sp-mod.com/mod/3800/questnavhud": "QuestNavHud",
+  "https://sp-mod.com/mod/3804/sicc-medical-case": "SICC Medical Case",
+  "https://sp-mod.com/mod/3803/spt-id-lens": "SPT ID Lens",
+  "https://sp-mod.com/mod/3802/simple-item-rarity": "Simple item rarity"
  },
  "novos": [
+  {
+   "titulo": "Simple item rarity",
+   "link": "https://sp-mod.com/mod/3802/simple-item-rarity",
+   "data": "28/12/2026 02:37 UTC"
+  },
+  {
+   "titulo": "SPT ID Lens",
+   "link": "https://sp-mod.com/mod/3803/spt-id-lens",
+   "data": "28/12/2026 02:37 UTC"
+  },
+  {
+   "titulo": "SICC Medical Case",
+   "link": "https://sp-mod.com/mod/3804/sicc-medical-case",
+   "data": "28/12/2026 02:37 UTC"
+  },
   {
    "titulo": "QuestNavHud",
    "link": "https://sp-mod.com/mod/3800/questnavhud",
@@ -758,22 +776,7 @@
    "titulo": "SearchFlow – Lightning Search（闪电搜索） – Instant Raid Search",
    "link": "https://sp-mod.com/mod/3720/searchflow-lightning-search-instant-raid-search",
    "data": "25/12/2026 18:14 UTC"
-  },
-  {
-   "titulo": "Dual Face Cover",
-   "link": "https://sp-mod.com/mod/3721/dual-face-cover",
-   "data": "25/12/2026 18:14 UTC"
-  },
-  {
-   "titulo": "Kai Item Modifier",
-   "link": "https://sp-mod.com/mod/3722/kai-item-modifier",
-   "data": "25/12/2026 18:14 UTC"
-  },
-  {
-   "titulo": "K-3PS-C's NVGs for Vanilla",
-   "link": "https://sp-mod.com/mod/3724/k-3ps-cs-nvgs-for-vanilla",
-   "data": "25/12/2026 18:14 UTC"
   }
  ],
- "ultima_checagem": "27/12/2026 21:49 UTC"
+ "ultima_checagem": "28/12/2026 02:37 UTC"
 }
