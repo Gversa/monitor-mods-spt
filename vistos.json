@@ -536,9 +536,15 @@
   "https://sp-mod.com/mod/3814/raidmute": "Raidmute",
   "https://sp-mod.com/mod/3813/enemymarkers-re": "EnemyMarkers_RE",
   "https://sp-mod.com/mod/3812/kai-giant-slayer": "Kai Giant Slayer",
-  "https://sp-mod.com/mod/3811/foxy-jumpscare": "Foxy Jumpscare"
+  "https://sp-mod.com/mod/3811/foxy-jumpscare": "Foxy Jumpscare",
+  "https://sp-mod.com/mod/3827/sages-lower-texture-resolution": "Sage's Lower Texture Resolution"
  },
  "novos": [
+  {
+   "titulo": "Sage's Lower Texture Resolution",
+   "link": "https://sp-mod.com/mod/3827/sages-lower-texture-resolution",
+   "data": "29/12/2026 04:32 UTC"
+  },
   {
    "titulo": "Foxy Jumpscare",
    "link": "https://sp-mod.com/mod/3811/foxy-jumpscare",
@@ -783,12 +789,7 @@
    "titulo": "Arcane Sync",
    "link": "https://sp-mod.com/mod/3758/arcane-sync",
    "data": "26/12/2026 17:14 UTC"
-  },
-  {
-   "titulo": "Point Aiming",
-   "link": "https://sp-mod.com/mod/3759/point-aiming",
-   "data": "26/12/2026 17:14 UTC"
   }
  ],
- "ultima_checagem": "28/12/2026 21:54 UTC"
+ "ultima_checagem": "29/12/2026 04:32 UTC"
 }
