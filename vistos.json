@@ -549,9 +549,57 @@
   "https://sp-mod.com/mod/3836/2b11-sani-mortar": "2B11 Sani Mortar",
   "https://sp-mod.com/mod/3835/the-labs-dark": "The Labs (Dark)",
   "https://sp-mod.com/mod/3834/keyrings": "Keyrings",
-  "https://sp-mod.com/mod/3831/voxs-key-guide": "Vox's Key Guide"
+  "https://sp-mod.com/mod/3831/voxs-key-guide": "Vox's Key Guide",
+  "https://sp-mod.com/mod/3853/spread-the-signal": "Spread the Signal",
+  "https://sp-mod.com/mod/3852/fkeyloottransfer": "FKeyLootTransfer",
+  "https://sp-mod.com/mod/3851/full-flash": "Full Flash",
+  "https://sp-mod.com/mod/3850/key-marker": "Key Marker",
+  "https://sp-mod.com/mod/3848/one-click-lab-keycard": "One-click Lab keycard",
+  "https://sp-mod.com/mod/3847/tushonka-stutter-begone": "Tushonka-Stutter-Begone",
+  "https://sp-mod.com/mod/3846/quartermaster-sell-all": "Quartermaster - Sell All",
+  "https://sp-mod.com/mod/3843/raid-host-optimizer": "Raid Host Optimizer"
  },
  "novos": [
+  {
+   "titulo": "Raid Host Optimizer",
+   "link": "https://sp-mod.com/mod/3843/raid-host-optimizer",
+   "data": "30/12/2026 03:13 UTC"
+  },
+  {
+   "titulo": "Quartermaster - Sell All",
+   "link": "https://sp-mod.com/mod/3846/quartermaster-sell-all",
+   "data": "30/12/2026 03:13 UTC"
+  },
+  {
+   "titulo": "Tushonka-Stutter-Begone",
+   "link": "https://sp-mod.com/mod/3847/tushonka-stutter-begone",
+   "data": "30/12/2026 03:13 UTC"
+  },
+  {
+   "titulo": "One-click Lab keycard",
+   "link": "https://sp-mod.com/mod/3848/one-click-lab-keycard",
+   "data": "30/12/2026 03:13 UTC"
+  },
+  {
+   "titulo": "Key Marker",
+   "link": "https://sp-mod.com/mod/3850/key-marker",
+   "data": "30/12/2026 03:13 UTC"
+  },
+  {
+   "titulo": "Full Flash",
+   "link": "https://sp-mod.com/mod/3851/full-flash",
+   "data": "30/12/2026 03:13 UTC"
+  },
+  {
+   "titulo": "FKeyLootTransfer",
+   "link": "https://sp-mod.com/mod/3852/fkeyloottransfer",
+   "data": "30/12/2026 03:13 UTC"
+  },
+  {
+   "titulo": "Spread the Signal",
+   "link": "https://sp-mod.com/mod/3853/spread-the-signal",
+   "data": "30/12/2026 03:13 UTC"
+  },
   {
    "titulo": "Vox's Key Guide",
    "link": "https://sp-mod.com/mod/3831/voxs-key-guide",
@@ -761,47 +809,7 @@
    "titulo": "Czech Guns",
    "link": "https://sp-mod.com/mod/3797/czech-guns",
    "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "Open Wide",
-   "link": "https://sp-mod.com/mod/3763/open-wide",
-   "data": "27/12/2026 02:11 UTC"
-  },
-  {
-   "titulo": "Is That a Door?",
-   "link": "https://sp-mod.com/mod/3764/is-that-a-door",
-   "data": "27/12/2026 02:11 UTC"
-  },
-  {
-   "titulo": "Scope Editor",
-   "link": "https://sp-mod.com/mod/3765/scope-editor",
-   "data": "27/12/2026 02:11 UTC"
-  },
-  {
-   "titulo": "Nyx Raid Companion",
-   "link": "https://sp-mod.com/mod/3767/nyx-raid-companion",
-   "data": "27/12/2026 02:11 UTC"
-  },
-  {
-   "titulo": "Scav Twin",
-   "link": "https://sp-mod.com/mod/3768/scav-twin",
-   "data": "27/12/2026 02:11 UTC"
-  },
-  {
-   "titulo": "TP-9M Field Terminal (PDA)",
-   "link": "https://sp-mod.com/mod/3769/tp-9m-field-terminal-pda",
-   "data": "27/12/2026 02:11 UTC"
-  },
-  {
-   "titulo": "Icebreaker Direct",
-   "link": "https://sp-mod.com/mod/3770/icebreaker-direct",
-   "data": "27/12/2026 02:11 UTC"
-  },
-  {
-   "titulo": "Vital Stim",
-   "link": "https://sp-mod.com/mod/3773/vital-stim",
-   "data": "27/12/2026 02:11 UTC"
   }
  ],
- "ultima_checagem": "29/12/2026 19:32 UTC"
+ "ultima_checagem": "30/12/2026 03:13 UTC"
 }
