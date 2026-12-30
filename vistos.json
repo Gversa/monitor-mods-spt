@@ -557,9 +557,81 @@
   "https://sp-mod.com/mod/3848/one-click-lab-keycard": "One-click Lab keycard",
   "https://sp-mod.com/mod/3847/tushonka-stutter-begone": "Tushonka-Stutter-Begone",
   "https://sp-mod.com/mod/3846/quartermaster-sell-all": "Quartermaster - Sell All",
-  "https://sp-mod.com/mod/3843/raid-host-optimizer": "Raid Host Optimizer"
+  "https://sp-mod.com/mod/3843/raid-host-optimizer": "Raid Host Optimizer",
+  "https://sp-mod.com/mod/3874/commando-guard": "Commando Guard",
+  "https://sp-mod.com/mod/3873/online-experience-head-eyes-simulator": "Online Experience - Head, Eyes Simulator",
+  "https://sp-mod.com/mod/3872/shatterpoint": "SHATTERPOINT",
+  "https://sp-mod.com/mod/3871/the-broker": "The Broker",
+  "https://sp-mod.com/mod/3870/random-encounters": "Random Encounters",
+  "https://sp-mod.com/mod/3869/shadowsight": "SHADOWSIGHT",
+  "https://sp-mod.com/mod/3867/btr-driver": "BTR Driver",
+  "https://sp-mod.com/mod/3866/manual-reloading": "Manual Reloading",
+  "https://sp-mod.com/mod/3864/gekos-better-armour": "Geko's Better Armour",
+  "https://sp-mod.com/mod/3863/m2-flamethrower": "M2 Flamethrower",
+  "https://sp-mod.com/mod/3860/force-mip-streaming": "Force Mip Streaming",
+  "https://sp-mod.com/mod/3858/pouchpotato": "PouchPotato"
  },
  "novos": [
+  {
+   "titulo": "PouchPotato",
+   "link": "https://sp-mod.com/mod/3858/pouchpotato",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "Force Mip Streaming",
+   "link": "https://sp-mod.com/mod/3860/force-mip-streaming",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "M2 Flamethrower",
+   "link": "https://sp-mod.com/mod/3863/m2-flamethrower",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "Geko's Better Armour",
+   "link": "https://sp-mod.com/mod/3864/gekos-better-armour",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "Manual Reloading",
+   "link": "https://sp-mod.com/mod/3866/manual-reloading",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "BTR Driver",
+   "link": "https://sp-mod.com/mod/3867/btr-driver",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "SHADOWSIGHT",
+   "link": "https://sp-mod.com/mod/3869/shadowsight",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "Random Encounters",
+   "link": "https://sp-mod.com/mod/3870/random-encounters",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "The Broker",
+   "link": "https://sp-mod.com/mod/3871/the-broker",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "SHATTERPOINT",
+   "link": "https://sp-mod.com/mod/3872/shatterpoint",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "Online Experience - Head, Eyes Simulator",
+   "link": "https://sp-mod.com/mod/3873/online-experience-head-eyes-simulator",
+   "data": "30/12/2026 18:57 UTC"
+  },
+  {
+   "titulo": "Commando Guard",
+   "link": "https://sp-mod.com/mod/3874/commando-guard",
+   "data": "30/12/2026 18:57 UTC"
+  },
   {
    "titulo": "Raid Host Optimizer",
    "link": "https://sp-mod.com/mod/3843/raid-host-optimizer",
@@ -749,67 +821,7 @@
    "titulo": "MP5 Enhanced",
    "link": "https://sp-mod.com/mod/3801/mp5-enhanced",
    "data": "27/12/2026 21:49 UTC"
-  },
-  {
-   "titulo": "Quick Sell (一键出售)",
-   "link": "https://sp-mod.com/mod/3786/quick-sell",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "Raid Replay",
-   "link": "https://sp-mod.com/mod/3787/raid-replay",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "Rain on Screen",
-   "link": "https://sp-mod.com/mod/3788/rain-on-screen",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "Kai Master Key",
-   "link": "https://sp-mod.com/mod/3789/kai-master-key",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "Custom Items Framework",
-   "link": "https://sp-mod.com/mod/3790/custom-items-framework",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "dasuantou - Fast Insurance",
-   "link": "https://sp-mod.com/mod/3791/dasuantou-fast-insurance",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "RegretPill  后悔药",
-   "link": "https://sp-mod.com/mod/3792/regretpill",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "Resonance HUD",
-   "link": "https://sp-mod.com/mod/3793/resonance-hud",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "Volcano's Quest Preview",
-   "link": "https://sp-mod.com/mod/3794/volcanos-quest-preview",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "FORESIGHT",
-   "link": "https://sp-mod.com/mod/3795/foresight",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "dasuantou - Quest Text Fix",
-   "link": "https://sp-mod.com/mod/3796/dasuantou-quest-text-fix",
-   "data": "27/12/2026 17:43 UTC"
-  },
-  {
-   "titulo": "Czech Guns",
-   "link": "https://sp-mod.com/mod/3797/czech-guns",
-   "data": "27/12/2026 17:43 UTC"
   }
  ],
- "ultima_checagem": "30/12/2026 03:13 UTC"
+ "ultima_checagem": "30/12/2026 18:57 UTC"
 }
