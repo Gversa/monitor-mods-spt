@@ -569,9 +569,39 @@
   "https://sp-mod.com/mod/3864/gekos-better-armour": "Geko's Better Armour",
   "https://sp-mod.com/mod/3863/m2-flamethrower": "M2 Flamethrower",
   "https://sp-mod.com/mod/3860/force-mip-streaming": "Force Mip Streaming",
-  "https://sp-mod.com/mod/3858/pouchpotato": "PouchPotato"
+  "https://sp-mod.com/mod/3858/pouchpotato": "PouchPotato",
+  "https://sp-mod.com/mod/3879/weapon-charms": "Weapon Charms",
+  "https://sp-mod.com/mod/3878/kellers-compass": "Keller's Compass",
+  "https://sp-mod.com/mod/3877/jei": "JEI",
+  "https://sp-mod.com/mod/3876/stow-anywhere": "Stow Anywhere",
+  "https://sp-mod.com/mod/3875/xm-50-high-intensity-flashbang": "XM-50 High intensity flashbang"
  },
  "novos": [
+  {
+   "titulo": "XM-50 High intensity flashbang",
+   "link": "https://sp-mod.com/mod/3875/xm-50-high-intensity-flashbang",
+   "data": "31/12/2026 03:21 UTC"
+  },
+  {
+   "titulo": "Stow Anywhere",
+   "link": "https://sp-mod.com/mod/3876/stow-anywhere",
+   "data": "31/12/2026 03:21 UTC"
+  },
+  {
+   "titulo": "JEI",
+   "link": "https://sp-mod.com/mod/3877/jei",
+   "data": "31/12/2026 03:21 UTC"
+  },
+  {
+   "titulo": "Keller's Compass",
+   "link": "https://sp-mod.com/mod/3878/kellers-compass",
+   "data": "31/12/2026 03:21 UTC"
+  },
+  {
+   "titulo": "Weapon Charms",
+   "link": "https://sp-mod.com/mod/3879/weapon-charms",
+   "data": "31/12/2026 03:21 UTC"
+  },
   {
    "titulo": "PouchPotato",
    "link": "https://sp-mod.com/mod/3858/pouchpotato",
@@ -796,32 +826,7 @@
    "titulo": "Hawks's Battle Pass : The High Table",
    "link": "https://sp-mod.com/mod/3825/hawkss-battle-pass-the-high-table",
    "data": "28/12/2026 21:54 UTC"
-  },
-  {
-   "titulo": "Simple item rarity",
-   "link": "https://sp-mod.com/mod/3802/simple-item-rarity",
-   "data": "28/12/2026 02:37 UTC"
-  },
-  {
-   "titulo": "SPT ID Lens",
-   "link": "https://sp-mod.com/mod/3803/spt-id-lens",
-   "data": "28/12/2026 02:37 UTC"
-  },
-  {
-   "titulo": "SICC Medical Case",
-   "link": "https://sp-mod.com/mod/3804/sicc-medical-case",
-   "data": "28/12/2026 02:37 UTC"
-  },
-  {
-   "titulo": "QuestNavHud",
-   "link": "https://sp-mod.com/mod/3800/questnavhud",
-   "data": "27/12/2026 21:49 UTC"
-  },
-  {
-   "titulo": "MP5 Enhanced",
-   "link": "https://sp-mod.com/mod/3801/mp5-enhanced",
-   "data": "27/12/2026 21:49 UTC"
   }
  ],
- "ultima_checagem": "30/12/2026 18:57 UTC"
+ "ultima_checagem": "31/12/2026 03:21 UTC"
 }
