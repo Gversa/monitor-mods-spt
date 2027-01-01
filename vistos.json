@@ -586,9 +586,15 @@
   "https://sp-mod.com/mod/3887/japanesetasktext": "JapaneseTaskText",
   "https://sp-mod.com/mod/3886/gear-hider": "Gear Hider",
   "https://sp-mod.com/mod/3884/enhanced-gunsmith": "Enhanced Gunsmith",
-  "https://sp-mod.com/mod/3883/paranormal-tarkivity": "Paranormal Tarkivity"
+  "https://sp-mod.com/mod/3883/paranormal-tarkivity": "Paranormal Tarkivity",
+  "https://sp-mod.com/mod/3899/release-to-select": "Release to Select"
  },
  "novos": [
+  {
+   "titulo": "Release to Select",
+   "link": "https://sp-mod.com/mod/3899/release-to-select",
+   "data": "01/01/2027 03:28 UTC"
+  },
   {
    "titulo": "Paranormal Tarkivity",
    "link": "https://sp-mod.com/mod/3883/paranormal-tarkivity",
@@ -833,12 +839,7 @@
    "titulo": "Expansion Store Control",
    "link": "https://sp-mod.com/mod/3845/expansion-store-control",
    "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "Sage's Lower Texture Resolution",
-   "link": "https://sp-mod.com/mod/3827/sages-lower-texture-resolution",
-   "data": "29/12/2026 04:32 UTC"
   }
  ],
- "ultima_checagem": "31/12/2026 19:25 UTC"
+ "ultima_checagem": "01/01/2027 03:28 UTC"
 }
