@@ -587,9 +587,81 @@
   "https://sp-mod.com/mod/3886/gear-hider": "Gear Hider",
   "https://sp-mod.com/mod/3884/enhanced-gunsmith": "Enhanced Gunsmith",
   "https://sp-mod.com/mod/3883/paranormal-tarkivity": "Paranormal Tarkivity",
-  "https://sp-mod.com/mod/3899/release-to-select": "Release to Select"
+  "https://sp-mod.com/mod/3899/release-to-select": "Release to Select",
+  "https://sp-mod.com/mod/3916/stash-lamp": "Stash Lamp",
+  "https://sp-mod.com/mod/3915/vs-quartermaster-in-game-item-browser-inventory-manager": "V's Quartermaster - In-Game Item Browser & Inventory Manager",
+  "https://sp-mod.com/mod/3914/tracercolor": "Tracercolor",
+  "https://sp-mod.com/mod/3912/instant-scav": "Instant Scav",
+  "https://sp-mod.com/mod/3911/nightmare-stables": "Nightmare Stables",
+  "https://sp-mod.com/mod/3909/hideout-armory": "Hideout++ - Armory",
+  "https://sp-mod.com/mod/3908/hideout-btr-garage": "Hideout++ - BTR Garage",
+  "https://sp-mod.com/mod/3907/gekos-better-malfunctions": "Geko's Better Malfunctions",
+  "https://sp-mod.com/mod/3906/killfeed": "Killfeed",
+  "https://sp-mod.com/mod/3904/drip-or-drown-backpacks": "Drip Or Drown - Backpacks",
+  "https://sp-mod.com/mod/3903/spt-voices": "SPT Voices+",
+  "https://sp-mod.com/mod/3902/profilesync": "ProfileSync"
  },
  "novos": [
+  {
+   "titulo": "ProfileSync",
+   "link": "https://sp-mod.com/mod/3902/profilesync",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "SPT Voices+",
+   "link": "https://sp-mod.com/mod/3903/spt-voices",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Drip Or Drown - Backpacks",
+   "link": "https://sp-mod.com/mod/3904/drip-or-drown-backpacks",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Killfeed",
+   "link": "https://sp-mod.com/mod/3906/killfeed",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Geko's Better Malfunctions",
+   "link": "https://sp-mod.com/mod/3907/gekos-better-malfunctions",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Hideout++ - BTR Garage",
+   "link": "https://sp-mod.com/mod/3908/hideout-btr-garage",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Hideout++ - Armory",
+   "link": "https://sp-mod.com/mod/3909/hideout-armory",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Nightmare Stables",
+   "link": "https://sp-mod.com/mod/3911/nightmare-stables",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Instant Scav",
+   "link": "https://sp-mod.com/mod/3912/instant-scav",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Tracercolor",
+   "link": "https://sp-mod.com/mod/3914/tracercolor",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "V's Quartermaster - In-Game Item Browser & Inventory Manager",
+   "link": "https://sp-mod.com/mod/3915/vs-quartermaster-in-game-item-browser-inventory-manager",
+   "data": "01/01/2027 19:22 UTC"
+  },
+  {
+   "titulo": "Stash Lamp",
+   "link": "https://sp-mod.com/mod/3916/stash-lamp",
+   "data": "01/01/2027 19:22 UTC"
+  },
   {
    "titulo": "Release to Select",
    "link": "https://sp-mod.com/mod/3899/release-to-select",
@@ -779,67 +851,7 @@
    "titulo": "Spread the Signal",
    "link": "https://sp-mod.com/mod/3853/spread-the-signal",
    "data": "30/12/2026 03:13 UTC"
-  },
-  {
-   "titulo": "Vox's Key Guide",
-   "link": "https://sp-mod.com/mod/3831/voxs-key-guide",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "Keyrings",
-   "link": "https://sp-mod.com/mod/3834/keyrings",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "The Labs (Dark)",
-   "link": "https://sp-mod.com/mod/3835/the-labs-dark",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "2B11 Sani Mortar",
-   "link": "https://sp-mod.com/mod/3836/2b11-sani-mortar",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "Icebreaker Rearmed",
-   "link": "https://sp-mod.com/mod/3837/icebreaker-rearmed",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "Kai Unlimited Containers",
-   "link": "https://sp-mod.com/mod/3838/kai-unlimited-containers",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "TRIO-HUD",
-   "link": "https://sp-mod.com/mod/3839/trio-hud",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "Faster Inventory",
-   "link": "https://sp-mod.com/mod/3840/faster-inventory",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "ImageGallery",
-   "link": "https://sp-mod.com/mod/3841/imagegallery",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "Grenade Alert",
-   "link": "https://sp-mod.com/mod/3842/grenade-alert",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "Less Mod Stutter",
-   "link": "https://sp-mod.com/mod/3844/less-mod-stutter",
-   "data": "29/12/2026 19:32 UTC"
-  },
-  {
-   "titulo": "Expansion Store Control",
-   "link": "https://sp-mod.com/mod/3845/expansion-store-control",
-   "data": "29/12/2026 19:32 UTC"
   }
  ],
- "ultima_checagem": "01/01/2027 03:28 UTC"
+ "ultima_checagem": "01/01/2027 19:22 UTC"
 }
