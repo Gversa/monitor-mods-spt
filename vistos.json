@@ -599,9 +599,45 @@
   "https://sp-mod.com/mod/3906/killfeed": "Killfeed",
   "https://sp-mod.com/mod/3904/drip-or-drown-backpacks": "Drip Or Drown - Backpacks",
   "https://sp-mod.com/mod/3903/spt-voices": "SPT Voices+",
-  "https://sp-mod.com/mod/3902/profilesync": "ProfileSync"
+  "https://sp-mod.com/mod/3902/profilesync": "ProfileSync",
+  "https://sp-mod.com/mod/3925/gothstnkaiotrader": "GothStnkAIOTrader",
+  "https://sp-mod.com/mod/3922/drip-or-drown-helmets": "Drip Or Drown - Helmets",
+  "https://sp-mod.com/mod/3920/christmas-reloaded": "Christmas Reloaded",
+  "https://sp-mod.com/mod/3918/drip-or-drown-armor-rigs": "Drip Or Drown - Armor & Rigs",
+  "https://sp-mod.com/mod/3917/t-pmc-clothing-backport": "T∗∗∗∗∗ PMC Clothing Backport",
+  "https://sp-mod.com/mod/3915/vs-quartermaster-in-game-inventory-character-editor": "V's Quartermaster - In-Game Inventory & Character Editor"
  },
  "novos": [
+  {
+   "titulo": "V's Quartermaster - In-Game Inventory & Character Editor",
+   "link": "https://sp-mod.com/mod/3915/vs-quartermaster-in-game-inventory-character-editor",
+   "data": "02/01/2027 03:02 UTC"
+  },
+  {
+   "titulo": "T∗∗∗∗∗ PMC Clothing Backport",
+   "link": "https://sp-mod.com/mod/3917/t-pmc-clothing-backport",
+   "data": "02/01/2027 03:02 UTC"
+  },
+  {
+   "titulo": "Drip Or Drown - Armor & Rigs",
+   "link": "https://sp-mod.com/mod/3918/drip-or-drown-armor-rigs",
+   "data": "02/01/2027 03:02 UTC"
+  },
+  {
+   "titulo": "Christmas Reloaded",
+   "link": "https://sp-mod.com/mod/3920/christmas-reloaded",
+   "data": "02/01/2027 03:02 UTC"
+  },
+  {
+   "titulo": "Drip Or Drown - Helmets",
+   "link": "https://sp-mod.com/mod/3922/drip-or-drown-helmets",
+   "data": "02/01/2027 03:02 UTC"
+  },
+  {
+   "titulo": "GothStnkAIOTrader",
+   "link": "https://sp-mod.com/mod/3925/gothstnkaiotrader",
+   "data": "02/01/2027 03:02 UTC"
+  },
   {
    "titulo": "ProfileSync",
    "link": "https://sp-mod.com/mod/3902/profilesync",
@@ -821,37 +857,7 @@
    "titulo": "Quartermaster - Sell All",
    "link": "https://sp-mod.com/mod/3846/quartermaster-sell-all",
    "data": "30/12/2026 03:13 UTC"
-  },
-  {
-   "titulo": "Tushonka-Stutter-Begone",
-   "link": "https://sp-mod.com/mod/3847/tushonka-stutter-begone",
-   "data": "30/12/2026 03:13 UTC"
-  },
-  {
-   "titulo": "One-click Lab keycard",
-   "link": "https://sp-mod.com/mod/3848/one-click-lab-keycard",
-   "data": "30/12/2026 03:13 UTC"
-  },
-  {
-   "titulo": "Key Marker",
-   "link": "https://sp-mod.com/mod/3850/key-marker",
-   "data": "30/12/2026 03:13 UTC"
-  },
-  {
-   "titulo": "Full Flash",
-   "link": "https://sp-mod.com/mod/3851/full-flash",
-   "data": "30/12/2026 03:13 UTC"
-  },
-  {
-   "titulo": "FKeyLootTransfer",
-   "link": "https://sp-mod.com/mod/3852/fkeyloottransfer",
-   "data": "30/12/2026 03:13 UTC"
-  },
-  {
-   "titulo": "Spread the Signal",
-   "link": "https://sp-mod.com/mod/3853/spread-the-signal",
-   "data": "30/12/2026 03:13 UTC"
   }
  ],
- "ultima_checagem": "01/01/2027 19:22 UTC"
+ "ultima_checagem": "02/01/2027 03:02 UTC"
 }
